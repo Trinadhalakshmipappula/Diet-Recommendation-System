@@ -1,0 +1,2296 @@
+user_id,food_name,rating,health_condition,calories
+U1,Grilled Chicken,2,Diabetes,382.0
+U1,Boiled Eggs,4,Diabetes,96.0
+U1,Pizza,2,Diabetes,127.0
+U1,Fruits,4,Diabetes,199.0
+U1,Salad,5,Diabetes,388.0
+U1,Sprouts,1,Diabetes,367.0
+U1,Curd,2,Diabetes,446.0
+U1,Fish Curry,5,Diabetes,294.0
+U2,Pizza,3,Diabetes,389.0
+U2,Grilled Chicken,3,Diabetes,493.0
+U2,Oats,1,Diabetes,453.0
+U2,Vegetable Curry,4,Diabetes,354.0
+U2,Idli,1,Diabetes,273.0
+U2,Fried Rice,1,Diabetes,362.0
+U2,Fruits,3,Diabetes,401.0
+U2,Chapati,5,Diabetes,265.0
+U2,Salad,5,Diabetes,178.0
+U2,Dosa,1,Diabetes,103.0
+U2,Brown Rice,2,Diabetes,475.0
+U2,Paneer,3,Diabetes,120.0
+U2,Smoothie,2,Diabetes,131.0
+U2,Burger,4,Diabetes,222.0
+U2,Soup,4,Diabetes,405.0
+U3,Curd,3,BP,309.0
+U3,Fish Curry,4,BP,218.0
+U3,Smoothie,5,BP,192.0
+U3,Grilled Chicken,3,BP,473.0
+U3,Chapati,1,BP,197.0
+U3,Paneer,1,BP,492.0
+U3,Sprouts,3,BP,285.0
+U3,Sweets,3,BP,113.0
+U3,Fried Rice,2,BP,370.0
+U3,Salad,3,BP,188.0
+U4,Dosa,2,BP,340.0
+U4,Fruits,4,BP,126.0
+U4,Grilled Chicken,1,BP,136.0
+U4,Pizza,2,BP,401.0
+U4,Boiled Eggs,2,BP,485.0
+U4,Curd,4,BP,385.0
+U4,Burger,1,BP,277.0
+U4,Idli,4,BP,385.0
+U4,Fried Rice,4,BP,350.0
+U4,Paneer,3,BP,363.0
+U4,Smoothie,1,BP,428.0
+U4,Sprouts,1,BP,429.0
+U4,Vegetable Curry,5,BP,464.0
+U4,Brown Rice,3,BP,473.0
+U5,Paneer,2,BP,339.0
+U5,Idli,1,BP,400.0
+U5,Vegetable Curry,3,BP,407.0
+U5,Dosa,5,BP,391.0
+U5,Oats,2,BP,158.0
+U5,Curd,3,BP,470.0
+U5,Fried Rice,2,BP,356.0
+U5,Fruits,5,BP,80.0
+U5,Grilled Chicken,5,BP,245.0
+U6,Salad,5,BP,447.0
+U6,Curd,4,BP,497.0
+U6,Paneer,1,BP,469.0
+U6,Boiled Eggs,5,BP,472.0
+U6,Brown Rice,2,BP,145.0
+U6,Fish Curry,4,BP,361.0
+U6,Burger,2,BP,215.0
+U6,Sweets,5,BP,390.0
+U7,Burger,1,BP,253.0
+U7,Smoothie,1,BP,381.0
+U7,Paneer,5,BP,197.0
+U7,Soup,5,BP,192.0
+U7,Curd,1,BP,116.0
+U7,Boiled Eggs,1,BP,197.0
+U7,Grilled Chicken,1,BP,96.0
+U7,Dosa,3,BP,116.0
+U7,Brown Rice,5,BP,201.0
+U7,Salad,3,BP,422.0
+U7,Sprouts,4,BP,189.0
+U8,Boiled Eggs,1,Diabetes,111.0
+U8,Sweets,4,Diabetes,452.0
+U8,Idli,3,Diabetes,489.0
+U8,Smoothie,1,Diabetes,207.0
+U8,Salad,2,Diabetes,177.0
+U8,Brown Rice,5,Diabetes,309.0
+U8,Sprouts,2,Diabetes,296.0
+U8,Fried Rice,2,Diabetes,222.0
+U8,Vegetable Curry,4,Diabetes,207.0
+U8,Soup,1,Diabetes,306.0
+U8,Burger,5,Diabetes,130.0
+U8,Fish Curry,1,Diabetes,413.0
+U8,Oats,5,Diabetes,87.0
+U8,Curd,1,Diabetes,465.0
+U8,Paneer,2,Diabetes,165.0
+U9,Sweets,3,BP,191.0
+U9,Smoothie,1,BP,376.0
+U9,Soup,5,BP,111.0
+U9,Brown Rice,3,BP,109.0
+U9,Vegetable Curry,1,BP,379.0
+U9,Pizza,4,BP,337.0
+U9,Oats,5,BP,160.0
+U9,Dosa,1,BP,340.0
+U9,Fruits,1,BP,175.0
+U9,Boiled Eggs,1,BP,384.0
+U9,Curd,1,BP,425.0
+U9,Burger,2,BP,286.0
+U9,Sprouts,1,BP,371.0
+U9,Fried Rice,2,BP,376.0
+U9,Grilled Chicken,5,BP,100.0
+U10,Pizza,3,Diabetes,314.0
+U10,Fish Curry,3,Diabetes,464.0
+U10,Fried Rice,1,Diabetes,84.0
+U10,Sprouts,4,Diabetes,398.0
+U10,Grilled Chicken,5,Diabetes,131.0
+U10,Salad,1,Diabetes,355.0
+U10,Burger,2,Diabetes,339.0
+U10,Curd,3,Diabetes,147.0
+U10,Vegetable Curry,3,Diabetes,115.0
+U10,Dosa,2,Diabetes,269.0
+U10,Fruits,3,Diabetes,160.0
+U10,Smoothie,4,Diabetes,358.0
+U10,Chapati,3,Diabetes,393.0
+U10,Soup,5,Diabetes,84.0
+U11,Fruits,3,BP,184.0
+U11,Grilled Chicken,3,BP,338.0
+U11,Salad,4,BP,208.0
+U11,Burger,1,BP,127.0
+U11,Fish Curry,4,BP,221.0
+U11,Sweets,1,BP,81.0
+U11,Dosa,3,BP,474.0
+U11,Paneer,2,BP,406.0
+U11,Fried Rice,3,BP,162.0
+U12,Burger,3,BP,266.0
+U12,Oats,1,BP,263.0
+U12,Salad,2,BP,429.0
+U12,Chapati,2,BP,421.0
+U12,Fruits,1,BP,261.0
+U12,Grilled Chicken,5,BP,288.0
+U12,Pizza,5,BP,463.0
+U12,Vegetable Curry,2,BP,201.0
+U12,Paneer,2,BP,489.0
+U12,Dosa,2,BP,291.0
+U12,Fried Rice,1,BP,171.0
+U12,Smoothie,3,BP,480.0
+U12,Curd,4,BP,490.0
+U12,Idli,2,BP,216.0
+U13,Soup,2,Diabetes,194.0
+U13,Brown Rice,1,Diabetes,417.0
+U13,Sweets,2,Diabetes,284.0
+U13,Boiled Eggs,3,Diabetes,222.0
+U13,Smoothie,1,Diabetes,475.0
+U13,Idli,3,Diabetes,259.0
+U13,Fried Rice,5,Diabetes,284.0
+U13,Vegetable Curry,5,Diabetes,249.0
+U13,Fruits,1,Diabetes,139.0
+U14,Pizza,5,BP,341.0
+U14,Grilled Chicken,1,BP,277.0
+U14,Brown Rice,5,BP,177.0
+U14,Salad,3,BP,102.0
+U14,Idli,4,BP,80.0
+U14,Vegetable Curry,5,BP,492.0
+U14,Curd,5,BP,431.0
+U14,Soup,2,BP,266.0
+U14,Dosa,4,BP,115.0
+U14,Smoothie,3,BP,399.0
+U15,Paneer,2,BP,178.0
+U15,Fried Rice,4,BP,420.0
+U15,Fish Curry,4,BP,426.0
+U15,Idli,2,BP,395.0
+U15,Sprouts,5,BP,234.0
+U15,Smoothie,4,BP,360.0
+U15,Curd,1,BP,235.0
+U15,Fruits,3,BP,187.0
+U15,Grilled Chicken,4,BP,482.0
+U16,Dosa,3,BP,195.0
+U16,Fish Curry,2,BP,155.0
+U16,Smoothie,1,BP,103.0
+U16,Fried Rice,2,BP,323.0
+U16,Sweets,5,BP,473.0
+U16,Soup,1,BP,313.0
+U16,Pizza,4,BP,402.0
+U16,Curd,5,BP,179.0
+U16,Chapati,4,BP,333.0
+U16,Sprouts,4,BP,204.0
+U16,Brown Rice,2,BP,415.0
+U16,Fruits,1,BP,464.0
+U16,Vegetable Curry,1,BP,478.0
+U16,Oats,4,BP,192.0
+U16,Paneer,2,BP,491.0
+U17,Burger,5,BP,366.0
+U17,Boiled Eggs,5,BP,242.0
+U17,Salad,4,BP,393.0
+U17,Dosa,5,BP,298.0
+U17,Fruits,5,BP,308.0
+U17,Soup,2,BP,460.0
+U17,Pizza,4,BP,310.0
+U17,Sprouts,3,BP,464.0
+U18,Fried Rice,5,Diabetes,121.0
+U18,Sweets,2,Diabetes,157.0
+U18,Boiled Eggs,2,Diabetes,276.0
+U18,Grilled Chicken,2,Diabetes,441.0
+U18,Dosa,2,Diabetes,112.0
+U18,Brown Rice,4,Diabetes,288.0
+U18,Curd,3,Diabetes,357.0
+U18,Fruits,4,Diabetes,292.0
+U18,Salad,1,Diabetes,185.0
+U18,Soup,4,Diabetes,279.0
+U18,Vegetable Curry,5,Diabetes,436.0
+U18,Paneer,1,Diabetes,471.0
+U19,Oats,4,BP,94.0
+U19,Curd,4,BP,252.0
+U19,Paneer,4,BP,450.0
+U19,Soup,2,BP,319.0
+U19,Idli,2,BP,398.0
+U19,Grilled Chicken,5,BP,93.0
+U19,Pizza,4,BP,383.0
+U19,Sweets,5,BP,419.0
+U19,Dosa,1,BP,122.0
+U19,Burger,4,BP,149.0
+U19,Salad,4,BP,173.0
+U19,Boiled Eggs,1,BP,213.0
+U19,Sprouts,4,BP,247.0
+U19,Chapati,2,BP,312.0
+U19,Fried Rice,3,BP,252.0
+U20,Idli,1,BP,206.0
+U20,Grilled Chicken,2,BP,90.0
+U20,Chapati,5,BP,158.0
+U20,Sweets,2,BP,144.0
+U20,Oats,4,BP,422.0
+U20,Curd,1,BP,368.0
+U20,Pizza,2,BP,318.0
+U20,Fried Rice,3,BP,472.0
+U20,Vegetable Curry,3,BP,165.0
+U20,Salad,5,BP,390.0
+U20,Brown Rice,1,BP,478.0
+U20,Soup,2,BP,239.0
+U21,Paneer,3,Diabetes,132.0
+U21,Pizza,3,Diabetes,430.0
+U21,Soup,5,Diabetes,492.0
+U21,Burger,1,Diabetes,487.0
+U21,Smoothie,5,Diabetes,480.0
+U21,Brown Rice,1,Diabetes,257.0
+U21,Fish Curry,5,Diabetes,299.0
+U21,Curd,3,Diabetes,115.0
+U22,Idli,2,BP,302.0
+U22,Sweets,2,BP,455.0
+U22,Salad,5,BP,413.0
+U22,Fish Curry,3,BP,395.0
+U22,Curd,5,BP,476.0
+U22,Sprouts,4,BP,318.0
+U22,Fried Rice,4,BP,454.0
+U22,Boiled Eggs,5,BP,217.0
+U23,Chapati,4,BP,246.0
+U23,Grilled Chicken,2,BP,329.0
+U23,Dosa,2,BP,261.0
+U23,Boiled Eggs,3,BP,254.0
+U23,Burger,3,BP,385.0
+U23,Paneer,3,BP,364.0
+U23,Sweets,1,BP,344.0
+U23,Sprouts,2,BP,123.0
+U23,Smoothie,2,BP,448.0
+U23,Vegetable Curry,4,BP,330.0
+U23,Oats,5,BP,468.0
+U24,Sweets,3,Diabetes,297.0
+U24,Dosa,5,Diabetes,249.0
+U24,Oats,3,Diabetes,439.0
+U24,Chapati,4,Diabetes,218.0
+U24,Paneer,3,Diabetes,208.0
+U24,Salad,2,Diabetes,141.0
+U24,Smoothie,2,Diabetes,241.0
+U24,Curd,1,Diabetes,460.0
+U24,Pizza,5,Diabetes,470.0
+U24,Fruits,2,Diabetes,178.0
+U24,Fish Curry,2,Diabetes,458.0
+U24,Vegetable Curry,4,Diabetes,221.0
+U24,Boiled Eggs,5,Diabetes,469.0
+U24,Sprouts,5,Diabetes,385.0
+U24,Idli,3,Diabetes,131.0
+U25,Boiled Eggs,3,Diabetes,437.0
+U25,Curd,2,Diabetes,406.0
+U25,Vegetable Curry,4,Diabetes,132.0
+U25,Paneer,1,Diabetes,373.0
+U25,Oats,3,Diabetes,320.0
+U25,Pizza,4,Diabetes,305.0
+U25,Grilled Chicken,3,Diabetes,174.0
+U25,Chapati,1,Diabetes,209.0
+U25,Fruits,4,Diabetes,138.0
+U25,Sweets,1,Diabetes,285.0
+U25,Sprouts,4,Diabetes,117.0
+U25,Idli,5,Diabetes,402.0
+U26,Fruits,5,Diabetes,484.0
+U26,Pizza,5,Diabetes,195.0
+U26,Paneer,5,Diabetes,274.0
+U26,Chapati,4,Diabetes,306.0
+U26,Boiled Eggs,3,Diabetes,381.0
+U26,Brown Rice,4,Diabetes,236.0
+U26,Grilled Chicken,5,Diabetes,397.0
+U26,Soup,1,Diabetes,392.0
+U26,Smoothie,1,Diabetes,470.0
+U26,Burger,2,Diabetes,400.0
+U27,Chapati,1,Diabetes,198.0
+U27,Vegetable Curry,3,Diabetes,441.0
+U27,Boiled Eggs,3,Diabetes,439.0
+U27,Pizza,4,Diabetes,116.0
+U27,Fish Curry,2,Diabetes,215.0
+U27,Sweets,5,Diabetes,418.0
+U27,Oats,2,Diabetes,297.0
+U27,Smoothie,1,Diabetes,358.0
+U27,Burger,2,Diabetes,411.0
+U27,Paneer,2,Diabetes,216.0
+U27,Curd,2,Diabetes,116.0
+U27,Fruits,1,Diabetes,164.0
+U28,Dosa,4,BP,456.0
+U28,Salad,3,BP,389.0
+U28,Fish Curry,3,BP,93.0
+U28,Paneer,1,BP,197.0
+U28,Soup,5,BP,380.0
+U28,Fruits,1,BP,471.0
+U28,Grilled Chicken,3,BP,375.0
+U28,Idli,1,BP,470.0
+U28,Boiled Eggs,2,BP,320.0
+U28,Curd,5,BP,413.0
+U28,Brown Rice,4,BP,222.0
+U28,Oats,2,BP,379.0
+U29,Chapati,5,BP,98.0
+U29,Sweets,4,BP,125.0
+U29,Curd,3,BP,209.0
+U29,Idli,3,BP,139.0
+U29,Sprouts,4,BP,343.0
+U29,Vegetable Curry,1,BP,416.0
+U29,Pizza,5,BP,316.0
+U29,Brown Rice,4,BP,107.0
+U29,Fish Curry,2,BP,345.0
+U29,Dosa,3,BP,398.0
+U29,Smoothie,4,BP,400.0
+U29,Boiled Eggs,4,BP,469.0
+U29,Fruits,1,BP,184.0
+U29,Fried Rice,3,BP,361.0
+U29,Salad,2,BP,227.0
+U30,Salad,2,BP,335.0
+U30,Oats,3,BP,340.0
+U30,Boiled Eggs,3,BP,292.0
+U30,Vegetable Curry,4,BP,321.0
+U30,Paneer,2,BP,313.0
+U30,Grilled Chicken,5,BP,154.0
+U30,Pizza,4,BP,177.0
+U30,Dosa,5,BP,340.0
+U30,Smoothie,2,BP,115.0
+U30,Brown Rice,3,BP,475.0
+U30,Fish Curry,4,BP,254.0
+U30,Sprouts,5,BP,216.0
+U30,Burger,1,BP,224.0
+U30,Idli,3,BP,380.0
+U30,Fried Rice,5,BP,417.0
+U31,Dosa,3,BP,176.0
+U31,Burger,2,BP,372.0
+U31,Sweets,4,BP,199.0
+U31,Curd,4,BP,102.0
+U31,Sprouts,3,BP,461.0
+U31,Grilled Chicken,4,BP,441.0
+U31,Soup,4,BP,277.0
+U31,Fish Curry,2,BP,333.0
+U31,Smoothie,1,BP,144.0
+U31,Boiled Eggs,5,BP,382.0
+U32,Dosa,2,BP,118.0
+U32,Salad,4,BP,480.0
+U32,Fried Rice,3,BP,253.0
+U32,Fish Curry,5,BP,434.0
+U32,Oats,4,BP,412.0
+U32,Curd,1,BP,248.0
+U32,Chapati,5,BP,274.0
+U32,Smoothie,3,BP,400.0
+U32,Sprouts,4,BP,357.0
+U33,Boiled Eggs,1,Diabetes,307.0
+U33,Paneer,2,Diabetes,435.0
+U33,Fish Curry,3,Diabetes,94.0
+U33,Chapati,1,Diabetes,246.0
+U33,Idli,1,Diabetes,230.0
+U33,Brown Rice,3,Diabetes,271.0
+U33,Soup,4,Diabetes,154.0
+U33,Sprouts,2,Diabetes,351.0
+U33,Curd,4,Diabetes,369.0
+U34,Vegetable Curry,3,Diabetes,315.0
+U34,Chapati,3,Diabetes,421.0
+U34,Soup,1,Diabetes,491.0
+U34,Boiled Eggs,4,Diabetes,227.0
+U34,Sweets,5,Diabetes,160.0
+U34,Dosa,1,Diabetes,306.0
+U34,Paneer,3,Diabetes,380.0
+U34,Pizza,3,Diabetes,407.0
+U34,Salad,4,Diabetes,433.0
+U34,Fried Rice,3,Diabetes,313.0
+U35,Soup,4,BP,220.0
+U35,Sweets,1,BP,369.0
+U35,Salad,1,BP,390.0
+U35,Boiled Eggs,4,BP,226.0
+U35,Fish Curry,2,BP,390.0
+U35,Paneer,3,BP,192.0
+U35,Vegetable Curry,2,BP,397.0
+U35,Dosa,3,BP,427.0
+U35,Fruits,2,BP,401.0
+U35,Curd,1,BP,401.0
+U35,Oats,1,BP,238.0
+U36,Pizza,2,BP,182.0
+U36,Curd,2,BP,482.0
+U36,Fruits,5,BP,267.0
+U36,Chapati,5,BP,336.0
+U36,Paneer,3,BP,164.0
+U36,Vegetable Curry,3,BP,326.0
+U36,Fish Curry,3,BP,462.0
+U36,Smoothie,3,BP,491.0
+U37,Chapati,3,Diabetes,379.0
+U37,Fruits,4,Diabetes,406.0
+U37,Boiled Eggs,3,Diabetes,135.0
+U37,Soup,2,Diabetes,321.0
+U37,Curd,1,Diabetes,397.0
+U37,Brown Rice,5,Diabetes,247.0
+U37,Fried Rice,5,Diabetes,193.0
+U37,Smoothie,1,Diabetes,405.0
+U37,Oats,4,Diabetes,438.0
+U37,Pizza,3,Diabetes,412.0
+U37,Grilled Chicken,4,Diabetes,139.0
+U37,Dosa,2,Diabetes,103.0
+U37,Burger,1,Diabetes,235.0
+U37,Fish Curry,4,Diabetes,139.0
+U37,Vegetable Curry,1,Diabetes,200.0
+U38,Dosa,3,Diabetes,191.0
+U38,Curd,4,Diabetes,307.0
+U38,Burger,2,Diabetes,265.0
+U38,Idli,1,Diabetes,431.0
+U38,Fruits,3,Diabetes,358.0
+U38,Fish Curry,3,Diabetes,111.0
+U38,Smoothie,4,Diabetes,221.0
+U38,Sprouts,2,Diabetes,142.0
+U38,Brown Rice,4,Diabetes,126.0
+U38,Boiled Eggs,2,Diabetes,408.0
+U38,Paneer,5,Diabetes,90.0
+U38,Fried Rice,1,Diabetes,482.0
+U38,Sweets,3,Diabetes,204.0
+U38,Oats,2,Diabetes,482.0
+U39,Burger,1,Diabetes,221.0
+U39,Smoothie,2,Diabetes,146.0
+U39,Pizza,5,Diabetes,208.0
+U39,Boiled Eggs,2,Diabetes,136.0
+U39,Sprouts,1,Diabetes,147.0
+U39,Soup,1,Diabetes,263.0
+U39,Chapati,2,Diabetes,381.0
+U39,Dosa,3,Diabetes,88.0
+U39,Paneer,2,Diabetes,215.0
+U40,Idli,1,Diabetes,311.0
+U40,Fried Rice,5,Diabetes,193.0
+U40,Salad,5,Diabetes,102.0
+U40,Chapati,5,Diabetes,234.0
+U40,Sweets,4,Diabetes,409.0
+U40,Boiled Eggs,1,Diabetes,111.0
+U40,Soup,4,Diabetes,285.0
+U40,Vegetable Curry,4,Diabetes,431.0
+U40,Grilled Chicken,1,Diabetes,331.0
+U40,Paneer,4,Diabetes,117.0
+U41,Fish Curry,4,Diabetes,338.0
+U41,Fruits,5,Diabetes,300.0
+U41,Chapati,1,Diabetes,486.0
+U41,Pizza,1,Diabetes,415.0
+U41,Grilled Chicken,5,Diabetes,449.0
+U41,Paneer,2,Diabetes,300.0
+U41,Sprouts,4,Diabetes,196.0
+U41,Dosa,4,Diabetes,253.0
+U41,Sweets,4,Diabetes,284.0
+U41,Vegetable Curry,4,Diabetes,453.0
+U41,Smoothie,1,Diabetes,240.0
+U41,Curd,4,Diabetes,240.0
+U41,Fried Rice,3,Diabetes,271.0
+U42,Chapati,4,Diabetes,261.0
+U42,Fish Curry,4,Diabetes,449.0
+U42,Pizza,1,Diabetes,227.0
+U42,Burger,5,Diabetes,239.0
+U42,Idli,3,Diabetes,133.0
+U42,Brown Rice,5,Diabetes,339.0
+U42,Curd,2,Diabetes,159.0
+U42,Sweets,4,Diabetes,194.0
+U42,Vegetable Curry,1,Diabetes,259.0
+U42,Fried Rice,5,Diabetes,268.0
+U42,Grilled Chicken,1,Diabetes,470.0
+U42,Oats,3,Diabetes,373.0
+U42,Soup,2,Diabetes,493.0
+U42,Boiled Eggs,4,Diabetes,367.0
+U42,Paneer,5,Diabetes,394.0
+U43,Oats,2,Diabetes,459.0
+U43,Vegetable Curry,1,Diabetes,126.0
+U43,Grilled Chicken,5,Diabetes,190.0
+U43,Paneer,4,Diabetes,294.0
+U43,Sprouts,4,Diabetes,254.0
+U43,Pizza,2,Diabetes,269.0
+U43,Fish Curry,3,Diabetes,449.0
+U43,Chapati,3,Diabetes,477.0
+U43,Soup,5,Diabetes,385.0
+U43,Fried Rice,1,Diabetes,106.0
+U43,Smoothie,2,Diabetes,160.0
+U43,Brown Rice,5,Diabetes,105.0
+U44,Dosa,1,Diabetes,225.0
+U44,Idli,5,Diabetes,329.0
+U44,Sweets,5,Diabetes,421.0
+U44,Fish Curry,3,Diabetes,103.0
+U44,Pizza,2,Diabetes,282.0
+U44,Fruits,5,Diabetes,108.0
+U44,Salad,1,Diabetes,184.0
+U44,Soup,3,Diabetes,188.0
+U44,Grilled Chicken,2,Diabetes,471.0
+U44,Brown Rice,3,Diabetes,228.0
+U44,Vegetable Curry,3,Diabetes,141.0
+U44,Smoothie,1,Diabetes,334.0
+U45,Fruits,1,BP,315.0
+U45,Soup,1,BP,240.0
+U45,Burger,5,BP,299.0
+U45,Boiled Eggs,5,BP,287.0
+U45,Curd,4,BP,228.0
+U45,Brown Rice,1,BP,287.0
+U45,Smoothie,1,BP,246.0
+U45,Sweets,2,BP,490.0
+U45,Oats,5,BP,315.0
+U45,Idli,3,BP,125.0
+U46,Boiled Eggs,3,BP,193.0
+U46,Idli,3,BP,478.0
+U46,Soup,2,BP,119.0
+U46,Fried Rice,5,BP,404.0
+U46,Chapati,1,BP,351.0
+U46,Smoothie,5,BP,179.0
+U46,Pizza,3,BP,259.0
+U46,Fruits,2,BP,200.0
+U46,Curd,1,BP,154.0
+U47,Vegetable Curry,5,BP,245.0
+U47,Fruits,3,BP,157.0
+U47,Chapati,4,BP,114.0
+U47,Fish Curry,4,BP,306.0
+U47,Sweets,3,BP,487.0
+U47,Boiled Eggs,3,BP,382.0
+U47,Soup,1,BP,260.0
+U47,Paneer,5,BP,117.0
+U47,Idli,3,BP,316.0
+U47,Dosa,4,BP,99.0
+U47,Curd,1,BP,268.0
+U48,Chapati,2,BP,244.0
+U48,Fried Rice,5,BP,323.0
+U48,Soup,5,BP,157.0
+U48,Dosa,1,BP,310.0
+U48,Brown Rice,1,BP,495.0
+U48,Boiled Eggs,3,BP,445.0
+U48,Burger,1,BP,338.0
+U48,Paneer,2,BP,100.0
+U48,Sprouts,2,BP,442.0
+U49,Fried Rice,1,BP,365.0
+U49,Fish Curry,4,BP,225.0
+U49,Vegetable Curry,3,BP,450.0
+U49,Curd,5,BP,156.0
+U49,Pizza,3,BP,121.0
+U49,Dosa,5,BP,419.0
+U49,Fruits,2,BP,259.0
+U49,Smoothie,3,BP,415.0
+U49,Soup,4,BP,146.0
+U49,Burger,5,BP,442.0
+U49,Paneer,1,BP,238.0
+U49,Oats,5,BP,272.0
+U49,Sprouts,3,BP,496.0
+U49,Grilled Chicken,2,BP,423.0
+U49,Chapati,5,BP,127.0
+U50,Oats,3,BP,483.0
+U50,Curd,1,BP,339.0
+U50,Paneer,5,BP,458.0
+U50,Vegetable Curry,5,BP,99.0
+U50,Smoothie,3,BP,472.0
+U50,Fried Rice,5,BP,147.0
+U50,Soup,5,BP,272.0
+U50,Boiled Eggs,2,BP,163.0
+U50,Salad,2,BP,434.0
+U50,Pizza,5,BP,494.0
+U50,Chapati,2,BP,449.0
+U50,Burger,4,BP,102.0
+U50,Brown Rice,4,BP,266.0
+U51,Fish Curry,4,Diabetes,337.0
+U51,Paneer,5,Diabetes,294.0
+U51,Dosa,2,Diabetes,498.0
+U51,Boiled Eggs,2,Diabetes,490.0
+U51,Fried Rice,5,Diabetes,150.0
+U51,Fruits,3,Diabetes,106.0
+U51,Soup,4,Diabetes,270.0
+U51,Idli,5,Diabetes,132.0
+U51,Sweets,5,Diabetes,143.0
+U51,Salad,3,Diabetes,122.0
+U51,Vegetable Curry,2,Diabetes,219.0
+U51,Curd,4,Diabetes,342.0
+U51,Grilled Chicken,2,Diabetes,303.0
+U51,Smoothie,1,Diabetes,193.0
+U51,Chapati,4,Diabetes,258.0
+U52,Brown Rice,2,Diabetes,150.0
+U52,Soup,1,Diabetes,226.0
+U52,Fried Rice,4,Diabetes,436.0
+U52,Curd,2,Diabetes,468.0
+U52,Boiled Eggs,4,Diabetes,309.0
+U52,Smoothie,5,Diabetes,82.0
+U52,Fish Curry,1,Diabetes,89.0
+U52,Vegetable Curry,3,Diabetes,190.0
+U52,Salad,2,Diabetes,360.0
+U52,Oats,5,Diabetes,350.0
+U52,Pizza,4,Diabetes,136.0
+U52,Idli,3,Diabetes,201.0
+U52,Paneer,3,Diabetes,142.0
+U52,Dosa,1,Diabetes,202.0
+U53,Chapati,2,BP,420.0
+U53,Salad,1,BP,348.0
+U53,Sweets,3,BP,114.0
+U53,Oats,5,BP,358.0
+U53,Boiled Eggs,5,BP,482.0
+U53,Curd,5,BP,363.0
+U53,Fish Curry,1,BP,279.0
+U53,Fruits,4,BP,102.0
+U53,Smoothie,4,BP,271.0
+U53,Fried Rice,3,BP,462.0
+U53,Paneer,1,BP,262.0
+U53,Vegetable Curry,1,BP,256.0
+U53,Pizza,2,BP,455.0
+U53,Soup,1,BP,475.0
+U53,Burger,5,BP,456.0
+U54,Brown Rice,2,BP,495.0
+U54,Curd,2,BP,112.0
+U54,Burger,4,BP,98.0
+U54,Sprouts,3,BP,183.0
+U54,Vegetable Curry,1,BP,485.0
+U54,Idli,2,BP,101.0
+U54,Soup,3,BP,238.0
+U54,Fried Rice,5,BP,283.0
+U54,Boiled Eggs,5,BP,322.0
+U54,Pizza,3,BP,98.0
+U55,Curd,2,Diabetes,334.0
+U55,Brown Rice,4,Diabetes,268.0
+U55,Sprouts,5,Diabetes,216.0
+U55,Grilled Chicken,1,Diabetes,452.0
+U55,Salad,4,Diabetes,120.0
+U55,Soup,4,Diabetes,388.0
+U55,Vegetable Curry,2,Diabetes,359.0
+U55,Smoothie,3,Diabetes,244.0
+U55,Dosa,1,Diabetes,120.0
+U55,Boiled Eggs,3,Diabetes,418.0
+U55,Fish Curry,3,Diabetes,236.0
+U55,Idli,4,Diabetes,388.0
+U56,Dosa,1,BP,423.0
+U56,Curd,4,BP,266.0
+U56,Fish Curry,5,BP,490.0
+U56,Brown Rice,2,BP,95.0
+U56,Pizza,2,BP,391.0
+U56,Paneer,4,BP,97.0
+U56,Smoothie,2,BP,114.0
+U56,Fruits,2,BP,478.0
+U56,Sprouts,3,BP,265.0
+U56,Oats,4,BP,370.0
+U57,Dosa,3,Diabetes,412.0
+U57,Curd,3,Diabetes,207.0
+U57,Pizza,1,Diabetes,93.0
+U57,Fish Curry,2,Diabetes,335.0
+U57,Chapati,5,Diabetes,278.0
+U57,Paneer,5,Diabetes,140.0
+U57,Sweets,3,Diabetes,476.0
+U57,Grilled Chicken,3,Diabetes,440.0
+U57,Vegetable Curry,4,Diabetes,189.0
+U57,Smoothie,5,Diabetes,226.0
+U58,Salad,3,BP,443.0
+U58,Fruits,1,BP,361.0
+U58,Chapati,5,BP,228.0
+U58,Dosa,3,BP,160.0
+U58,Vegetable Curry,2,BP,486.0
+U58,Fried Rice,3,BP,340.0
+U58,Curd,2,BP,142.0
+U58,Boiled Eggs,2,BP,485.0
+U58,Brown Rice,2,BP,201.0
+U58,Sprouts,4,BP,93.0
+U58,Sweets,3,BP,363.0
+U59,Burger,1,BP,310.0
+U59,Fruits,4,BP,428.0
+U59,Chapati,5,BP,256.0
+U59,Fish Curry,2,BP,479.0
+U59,Paneer,5,BP,407.0
+U59,Smoothie,5,BP,173.0
+U59,Curd,2,BP,301.0
+U59,Idli,5,BP,108.0
+U59,Boiled Eggs,1,BP,345.0
+U59,Grilled Chicken,2,BP,235.0
+U59,Dosa,2,BP,162.0
+U59,Sweets,3,BP,443.0
+U59,Brown Rice,2,BP,257.0
+U59,Soup,5,BP,225.0
+U59,Fried Rice,1,BP,208.0
+U60,Fruits,5,Diabetes,101.0
+U60,Paneer,1,Diabetes,121.0
+U60,Burger,1,Diabetes,408.0
+U60,Chapati,5,Diabetes,215.0
+U60,Vegetable Curry,2,Diabetes,472.0
+U60,Pizza,5,Diabetes,293.0
+U60,Dosa,5,Diabetes,407.0
+U60,Fried Rice,1,Diabetes,334.0
+U60,Soup,5,Diabetes,228.0
+U60,Sprouts,3,Diabetes,327.0
+U60,Idli,2,Diabetes,492.0
+U60,Sweets,4,Diabetes,232.0
+U61,Brown Rice,2,BP,240.0
+U61,Vegetable Curry,3,BP,455.0
+U61,Dosa,3,BP,284.0
+U61,Idli,2,BP,469.0
+U61,Sweets,3,BP,343.0
+U61,Boiled Eggs,5,BP,134.0
+U61,Salad,3,BP,203.0
+U61,Pizza,4,BP,142.0
+U61,Paneer,3,BP,310.0
+U62,Salad,3,Diabetes,177.0
+U62,Brown Rice,2,Diabetes,335.0
+U62,Paneer,5,Diabetes,319.0
+U62,Soup,4,Diabetes,237.0
+U62,Idli,4,Diabetes,91.0
+U62,Fish Curry,1,Diabetes,281.0
+U62,Sweets,5,Diabetes,314.0
+U62,Chapati,2,Diabetes,190.0
+U62,Vegetable Curry,5,Diabetes,260.0
+U62,Burger,1,Diabetes,105.0
+U63,Fish Curry,5,BP,367.0
+U63,Sweets,2,BP,265.0
+U63,Paneer,5,BP,227.0
+U63,Oats,1,BP,277.0
+U63,Salad,5,BP,310.0
+U63,Smoothie,5,BP,223.0
+U63,Chapati,5,BP,428.0
+U63,Fruits,5,BP,140.0
+U63,Curd,2,BP,129.0
+U63,Vegetable Curry,4,BP,271.0
+U63,Dosa,3,BP,365.0
+U63,Sprouts,3,BP,466.0
+U63,Fried Rice,2,BP,181.0
+U63,Pizza,5,BP,340.0
+U63,Boiled Eggs,4,BP,336.0
+U64,Brown Rice,2,Diabetes,247.0
+U64,Fruits,5,Diabetes,243.0
+U64,Sprouts,2,Diabetes,281.0
+U64,Sweets,5,Diabetes,458.0
+U64,Dosa,3,Diabetes,383.0
+U64,Chapati,3,Diabetes,339.0
+U64,Paneer,5,Diabetes,352.0
+U64,Grilled Chicken,4,Diabetes,442.0
+U65,Oats,5,BP,196.0
+U65,Curd,1,BP,378.0
+U65,Sprouts,4,BP,167.0
+U65,Salad,5,BP,402.0
+U65,Idli,5,BP,476.0
+U65,Paneer,4,BP,155.0
+U65,Fruits,2,BP,96.0
+U65,Soup,5,BP,438.0
+U65,Pizza,1,BP,177.0
+U65,Burger,1,BP,305.0
+U65,Fish Curry,3,BP,294.0
+U65,Boiled Eggs,2,BP,291.0
+U65,Sweets,2,BP,290.0
+U65,Vegetable Curry,5,BP,476.0
+U65,Grilled Chicken,5,BP,321.0
+U66,Fried Rice,5,Diabetes,255.0
+U66,Smoothie,5,Diabetes,261.0
+U66,Burger,3,Diabetes,392.0
+U66,Sprouts,4,Diabetes,178.0
+U66,Sweets,2,Diabetes,222.0
+U66,Grilled Chicken,5,Diabetes,232.0
+U66,Pizza,2,Diabetes,232.0
+U66,Vegetable Curry,3,Diabetes,440.0
+U66,Chapati,2,Diabetes,433.0
+U66,Boiled Eggs,4,Diabetes,242.0
+U67,Burger,3,BP,306.0
+U67,Grilled Chicken,3,BP,462.0
+U67,Paneer,4,BP,189.0
+U67,Salad,2,BP,355.0
+U67,Soup,3,BP,367.0
+U67,Dosa,3,BP,150.0
+U67,Smoothie,1,BP,395.0
+U67,Vegetable Curry,5,BP,202.0
+U67,Chapati,2,BP,105.0
+U67,Fruits,5,BP,195.0
+U67,Oats,2,BP,106.0
+U67,Sprouts,1,BP,291.0
+U67,Brown Rice,3,BP,447.0
+U68,Fruits,2,BP,467.0
+U68,Oats,3,BP,244.0
+U68,Burger,3,BP,410.0
+U68,Vegetable Curry,1,BP,473.0
+U68,Idli,1,BP,413.0
+U68,Sprouts,5,BP,198.0
+U68,Boiled Eggs,5,BP,458.0
+U68,Sweets,1,BP,169.0
+U68,Dosa,4,BP,170.0
+U69,Sweets,5,Diabetes,319.0
+U69,Vegetable Curry,3,Diabetes,178.0
+U69,Paneer,1,Diabetes,249.0
+U69,Brown Rice,2,Diabetes,454.0
+U69,Oats,4,Diabetes,411.0
+U69,Fruits,3,Diabetes,447.0
+U69,Burger,2,Diabetes,87.0
+U69,Idli,3,Diabetes,484.0
+U69,Fried Rice,3,Diabetes,370.0
+U69,Pizza,2,Diabetes,169.0
+U69,Dosa,5,Diabetes,407.0
+U69,Boiled Eggs,4,Diabetes,298.0
+U69,Grilled Chicken,5,Diabetes,247.0
+U69,Curd,1,Diabetes,285.0
+U70,Fruits,3,Diabetes,234.0
+U70,Sweets,5,Diabetes,450.0
+U70,Sprouts,5,Diabetes,85.0
+U70,Boiled Eggs,3,Diabetes,414.0
+U70,Oats,3,Diabetes,434.0
+U70,Fish Curry,2,Diabetes,111.0
+U70,Smoothie,1,Diabetes,318.0
+U70,Salad,3,Diabetes,161.0
+U70,Fried Rice,4,Diabetes,431.0
+U70,Dosa,5,Diabetes,440.0
+U71,Paneer,5,BP,271.0
+U71,Curd,4,BP,439.0
+U71,Boiled Eggs,5,BP,321.0
+U71,Burger,5,BP,490.0
+U71,Fruits,2,BP,470.0
+U71,Fried Rice,2,BP,428.0
+U71,Chapati,5,BP,483.0
+U71,Dosa,1,BP,349.0
+U71,Pizza,4,BP,350.0
+U72,Pizza,3,BP,346.0
+U72,Salad,4,BP,139.0
+U72,Brown Rice,2,BP,447.0
+U72,Fried Rice,5,BP,330.0
+U72,Smoothie,1,BP,341.0
+U72,Paneer,4,BP,494.0
+U72,Grilled Chicken,1,BP,312.0
+U72,Chapati,2,BP,342.0
+U72,Soup,4,BP,313.0
+U73,Paneer,1,Diabetes,321.0
+U73,Oats,1,Diabetes,226.0
+U73,Soup,4,Diabetes,172.0
+U73,Grilled Chicken,2,Diabetes,472.0
+U73,Pizza,4,Diabetes,271.0
+U73,Curd,4,Diabetes,309.0
+U73,Salad,4,Diabetes,272.0
+U73,Fish Curry,1,Diabetes,429.0
+U73,Brown Rice,5,Diabetes,148.0
+U73,Sweets,3,Diabetes,140.0
+U73,Smoothie,2,Diabetes,355.0
+U73,Vegetable Curry,4,Diabetes,350.0
+U73,Dosa,2,Diabetes,452.0
+U73,Fruits,2,Diabetes,81.0
+U73,Sprouts,1,Diabetes,232.0
+U74,Burger,2,BP,114.0
+U74,Soup,1,BP,384.0
+U74,Boiled Eggs,1,BP,308.0
+U74,Fish Curry,5,BP,424.0
+U74,Dosa,1,BP,205.0
+U74,Vegetable Curry,1,BP,285.0
+U74,Chapati,4,BP,199.0
+U74,Fruits,5,BP,191.0
+U74,Salad,1,BP,151.0
+U74,Brown Rice,5,BP,228.0
+U74,Oats,2,BP,497.0
+U74,Smoothie,5,BP,243.0
+U74,Paneer,5,BP,386.0
+U74,Sprouts,3,BP,201.0
+U75,Fried Rice,4,BP,364.0
+U75,Boiled Eggs,4,BP,104.0
+U75,Idli,3,BP,409.0
+U75,Paneer,4,BP,482.0
+U75,Grilled Chicken,5,BP,243.0
+U75,Oats,4,BP,289.0
+U75,Sweets,2,BP,233.0
+U75,Fish Curry,4,BP,174.0
+U75,Curd,5,BP,322.0
+U75,Chapati,2,BP,195.0
+U76,Dosa,3,BP,184.0
+U76,Brown Rice,3,BP,411.0
+U76,Burger,1,BP,310.0
+U76,Idli,3,BP,127.0
+U76,Fried Rice,5,BP,450.0
+U76,Grilled Chicken,2,BP,106.0
+U76,Fish Curry,3,BP,273.0
+U76,Chapati,5,BP,388.0
+U76,Smoothie,1,BP,117.0
+U76,Salad,2,BP,491.0
+U77,Smoothie,3,Diabetes,477.0
+U77,Sprouts,3,Diabetes,274.0
+U77,Paneer,4,Diabetes,353.0
+U77,Oats,3,Diabetes,237.0
+U77,Fish Curry,3,Diabetes,264.0
+U77,Dosa,5,Diabetes,334.0
+U77,Salad,4,Diabetes,130.0
+U77,Curd,4,Diabetes,469.0
+U77,Brown Rice,3,Diabetes,184.0
+U77,Boiled Eggs,3,Diabetes,240.0
+U77,Idli,4,Diabetes,103.0
+U77,Burger,5,Diabetes,193.0
+U77,Sweets,2,Diabetes,88.0
+U77,Soup,3,Diabetes,363.0
+U77,Fruits,5,Diabetes,376.0
+U78,Fruits,4,BP,450.0
+U78,Smoothie,4,BP,315.0
+U78,Sprouts,2,BP,455.0
+U78,Boiled Eggs,3,BP,166.0
+U78,Soup,2,BP,448.0
+U78,Paneer,5,BP,330.0
+U78,Idli,2,BP,357.0
+U78,Salad,1,BP,348.0
+U78,Fried Rice,1,BP,118.0
+U78,Grilled Chicken,1,BP,471.0
+U78,Vegetable Curry,1,BP,291.0
+U78,Fish Curry,2,BP,402.0
+U79,Fruits,5,Diabetes,327.0
+U79,Oats,4,Diabetes,88.0
+U79,Smoothie,1,Diabetes,352.0
+U79,Fried Rice,5,Diabetes,290.0
+U79,Dosa,1,Diabetes,88.0
+U79,Vegetable Curry,5,Diabetes,449.0
+U79,Pizza,3,Diabetes,354.0
+U79,Paneer,3,Diabetes,88.0
+U79,Sprouts,5,Diabetes,496.0
+U80,Salad,3,BP,487.0
+U80,Fish Curry,4,BP,120.0
+U80,Fried Rice,3,BP,287.0
+U80,Fruits,4,BP,369.0
+U80,Boiled Eggs,2,BP,436.0
+U80,Pizza,2,BP,233.0
+U80,Paneer,1,BP,414.0
+U80,Grilled Chicken,1,BP,127.0
+U80,Burger,4,BP,274.0
+U80,Vegetable Curry,4,BP,362.0
+U81,Oats,5,BP,128.0
+U81,Vegetable Curry,5,BP,101.0
+U81,Chapati,2,BP,188.0
+U81,Sweets,5,BP,323.0
+U81,Idli,3,BP,103.0
+U81,Sprouts,1,BP,430.0
+U81,Soup,3,BP,358.0
+U81,Pizza,5,BP,416.0
+U82,Sprouts,2,Diabetes,370.0
+U82,Oats,4,Diabetes,426.0
+U82,Smoothie,5,Diabetes,249.0
+U82,Fruits,4,Diabetes,466.0
+U82,Soup,2,Diabetes,484.0
+U82,Dosa,1,Diabetes,336.0
+U82,Brown Rice,3,Diabetes,107.0
+U82,Fried Rice,1,Diabetes,303.0
+U82,Chapati,2,Diabetes,118.0
+U82,Paneer,3,Diabetes,389.0
+U83,Oats,5,BP,231.0
+U83,Grilled Chicken,2,BP,445.0
+U83,Dosa,1,BP,122.0
+U83,Sweets,3,BP,158.0
+U83,Boiled Eggs,4,BP,444.0
+U83,Vegetable Curry,2,BP,458.0
+U83,Pizza,4,BP,242.0
+U83,Smoothie,3,BP,134.0
+U83,Soup,1,BP,82.0
+U83,Chapati,3,BP,307.0
+U83,Paneer,3,BP,469.0
+U83,Curd,3,BP,132.0
+U83,Brown Rice,2,BP,124.0
+U84,Dosa,3,Diabetes,291.0
+U84,Burger,4,Diabetes,478.0
+U84,Pizza,1,Diabetes,451.0
+U84,Fried Rice,5,Diabetes,204.0
+U84,Idli,5,Diabetes,346.0
+U84,Brown Rice,2,Diabetes,430.0
+U84,Oats,4,Diabetes,166.0
+U84,Fish Curry,2,Diabetes,217.0
+U84,Vegetable Curry,3,Diabetes,217.0
+U84,Grilled Chicken,4,Diabetes,154.0
+U84,Soup,1,Diabetes,165.0
+U84,Curd,4,Diabetes,221.0
+U84,Smoothie,4,Diabetes,233.0
+U84,Sweets,4,Diabetes,480.0
+U85,Grilled Chicken,4,Diabetes,251.0
+U85,Boiled Eggs,4,Diabetes,497.0
+U85,Sweets,5,Diabetes,149.0
+U85,Smoothie,3,Diabetes,244.0
+U85,Dosa,5,Diabetes,435.0
+U85,Brown Rice,2,Diabetes,325.0
+U85,Chapati,3,Diabetes,170.0
+U85,Fruits,4,Diabetes,243.0
+U85,Oats,3,Diabetes,456.0
+U85,Fried Rice,4,Diabetes,374.0
+U85,Vegetable Curry,2,Diabetes,246.0
+U85,Sprouts,4,Diabetes,223.0
+U85,Paneer,4,Diabetes,266.0
+U86,Pizza,4,Diabetes,151.0
+U86,Burger,3,Diabetes,203.0
+U86,Vegetable Curry,3,Diabetes,417.0
+U86,Oats,2,Diabetes,446.0
+U86,Dosa,4,Diabetes,484.0
+U86,Curd,4,Diabetes,117.0
+U86,Salad,4,Diabetes,386.0
+U86,Boiled Eggs,4,Diabetes,378.0
+U86,Fruits,4,Diabetes,353.0
+U86,Brown Rice,5,Diabetes,434.0
+U86,Smoothie,4,Diabetes,358.0
+U87,Burger,1,Diabetes,85.0
+U87,Chapati,1,Diabetes,212.0
+U87,Salad,2,Diabetes,341.0
+U87,Boiled Eggs,5,Diabetes,365.0
+U87,Curd,5,Diabetes,432.0
+U87,Pizza,5,Diabetes,193.0
+U87,Sprouts,4,Diabetes,271.0
+U87,Paneer,4,Diabetes,317.0
+U87,Oats,5,Diabetes,433.0
+U87,Soup,5,Diabetes,157.0
+U87,Smoothie,3,Diabetes,92.0
+U87,Vegetable Curry,4,Diabetes,133.0
+U87,Idli,3,Diabetes,292.0
+U88,Fruits,3,Diabetes,323.0
+U88,Curd,1,Diabetes,304.0
+U88,Paneer,4,Diabetes,243.0
+U88,Sprouts,1,Diabetes,233.0
+U88,Dosa,1,Diabetes,494.0
+U88,Soup,1,Diabetes,91.0
+U88,Salad,3,Diabetes,411.0
+U88,Grilled Chicken,1,Diabetes,426.0
+U88,Boiled Eggs,2,Diabetes,459.0
+U89,Burger,2,Diabetes,407.0
+U89,Vegetable Curry,4,Diabetes,282.0
+U89,Sprouts,1,Diabetes,457.0
+U89,Idli,5,Diabetes,181.0
+U89,Dosa,4,Diabetes,383.0
+U89,Salad,4,Diabetes,279.0
+U89,Soup,1,Diabetes,440.0
+U89,Smoothie,2,Diabetes,185.0
+U89,Fish Curry,3,Diabetes,465.0
+U89,Chapati,1,Diabetes,375.0
+U90,Curd,3,Diabetes,385.0
+U90,Sprouts,4,Diabetes,392.0
+U90,Smoothie,4,Diabetes,380.0
+U90,Dosa,1,Diabetes,258.0
+U90,Salad,3,Diabetes,314.0
+U90,Fruits,5,Diabetes,168.0
+U90,Pizza,3,Diabetes,394.0
+U90,Boiled Eggs,5,Diabetes,123.0
+U90,Grilled Chicken,2,Diabetes,240.0
+U90,Idli,1,Diabetes,202.0
+U91,Vegetable Curry,4,BP,296.0
+U91,Curd,2,BP,329.0
+U91,Fruits,5,BP,435.0
+U91,Fried Rice,2,BP,364.0
+U91,Soup,2,BP,330.0
+U91,Smoothie,3,BP,151.0
+U91,Paneer,2,BP,241.0
+U91,Chapati,4,BP,397.0
+U91,Idli,1,BP,263.0
+U92,Fruits,2,Diabetes,229.0
+U92,Smoothie,1,Diabetes,220.0
+U92,Soup,2,Diabetes,355.0
+U92,Fried Rice,3,Diabetes,166.0
+U92,Sweets,4,Diabetes,369.0
+U92,Pizza,4,Diabetes,361.0
+U92,Sprouts,5,Diabetes,137.0
+U92,Boiled Eggs,5,Diabetes,138.0
+U92,Dosa,3,Diabetes,476.0
+U92,Burger,5,Diabetes,267.0
+U92,Idli,5,Diabetes,467.0
+U92,Chapati,1,Diabetes,469.0
+U92,Brown Rice,4,Diabetes,359.0
+U92,Fish Curry,2,Diabetes,297.0
+U92,Oats,1,Diabetes,456.0
+U93,Brown Rice,5,Diabetes,403.0
+U93,Dosa,4,Diabetes,164.0
+U93,Grilled Chicken,5,Diabetes,151.0
+U93,Curd,2,Diabetes,496.0
+U93,Chapati,2,Diabetes,492.0
+U93,Boiled Eggs,1,Diabetes,371.0
+U93,Idli,3,Diabetes,352.0
+U93,Fish Curry,3,Diabetes,385.0
+U93,Salad,5,Diabetes,166.0
+U93,Fried Rice,3,Diabetes,440.0
+U93,Paneer,3,Diabetes,228.0
+U93,Vegetable Curry,5,Diabetes,216.0
+U94,Idli,4,Diabetes,330.0
+U94,Brown Rice,2,Diabetes,375.0
+U94,Grilled Chicken,3,Diabetes,401.0
+U94,Fruits,4,Diabetes,272.0
+U94,Fried Rice,4,Diabetes,118.0
+U94,Salad,1,Diabetes,286.0
+U94,Chapati,5,Diabetes,463.0
+U94,Curd,3,Diabetes,435.0
+U94,Vegetable Curry,3,Diabetes,312.0
+U94,Dosa,4,Diabetes,247.0
+U95,Dosa,3,Diabetes,245.0
+U95,Curd,3,Diabetes,252.0
+U95,Chapati,5,Diabetes,375.0
+U95,Soup,2,Diabetes,369.0
+U95,Smoothie,4,Diabetes,483.0
+U95,Sweets,3,Diabetes,429.0
+U95,Idli,1,Diabetes,103.0
+U95,Salad,1,Diabetes,400.0
+U95,Boiled Eggs,4,Diabetes,88.0
+U96,Dosa,3,Diabetes,127.0
+U96,Fish Curry,3,Diabetes,208.0
+U96,Oats,1,Diabetes,270.0
+U96,Idli,2,Diabetes,106.0
+U96,Smoothie,4,Diabetes,400.0
+U96,Curd,3,Diabetes,451.0
+U96,Chapati,2,Diabetes,299.0
+U96,Sprouts,1,Diabetes,440.0
+U96,Fruits,1,Diabetes,80.0
+U96,Fried Rice,2,Diabetes,324.0
+U97,Pizza,2,Diabetes,324.0
+U97,Boiled Eggs,1,Diabetes,197.0
+U97,Fried Rice,4,Diabetes,125.0
+U97,Dosa,1,Diabetes,132.0
+U97,Oats,3,Diabetes,268.0
+U97,Sweets,3,Diabetes,150.0
+U97,Curd,4,Diabetes,476.0
+U97,Vegetable Curry,2,Diabetes,408.0
+U97,Brown Rice,2,Diabetes,115.0
+U97,Smoothie,5,Diabetes,368.0
+U99,Smoothie,2,Diabetes,335.0
+U99,Fried Rice,5,Diabetes,116.0
+U99,Pizza,5,Diabetes,86.0
+U99,Fish Curry,3,Diabetes,242.0
+U99,Soup,2,Diabetes,278.0
+U99,Fruits,5,Diabetes,295.0
+U99,Sprouts,3,Diabetes,359.0
+U99,Oats,2,Diabetes,470.0
+U99,Salad,4,Diabetes,474.0
+U99,Boiled Eggs,1,Diabetes,88.0
+U99,Burger,5,Diabetes,114.0
+U99,Brown Rice,1,Diabetes,214.0
+U100,Brown Rice,1,Diabetes,407.0
+U100,Soup,5,Diabetes,355.0
+U100,Fried Rice,5,Diabetes,158.0
+U100,Paneer,3,Diabetes,122.0
+U100,Idli,3,Diabetes,120.0
+U100,Smoothie,5,Diabetes,184.0
+U100,Curd,2,Diabetes,354.0
+U100,Dosa,3,Diabetes,280.0
+U101,Idli,3,Diabetes,421.0
+U101,Boiled Eggs,2,Diabetes,141.0
+U101,Brown Rice,1,Diabetes,442.0
+U101,Pizza,2,Diabetes,439.0
+U101,Chapati,1,Diabetes,163.0
+U101,Dosa,4,Diabetes,257.0
+U101,Smoothie,5,Diabetes,344.0
+U101,Burger,3,Diabetes,165.0
+U101,Fried Rice,3,Diabetes,144.0
+U101,Paneer,3,Diabetes,455.0
+U101,Sprouts,1,Diabetes,474.0
+U101,Oats,1,Diabetes,251.0
+U102,Fried Rice,3,BP,160.0
+U102,Chapati,3,BP,475.0
+U102,Grilled Chicken,1,BP,373.0
+U102,Pizza,1,BP,196.0
+U102,Sweets,5,BP,81.0
+U102,Boiled Eggs,1,BP,86.0
+U102,Burger,2,BP,103.0
+U102,Vegetable Curry,4,BP,266.0
+U102,Oats,4,BP,156.0
+U102,Dosa,2,BP,98.0
+U102,Paneer,5,BP,491.0
+U102,Fish Curry,4,BP,194.0
+U103,Idli,5,BP,103.0
+U103,Sprouts,4,BP,115.0
+U103,Grilled Chicken,4,BP,224.0
+U103,Chapati,3,BP,247.0
+U103,Curd,1,BP,363.0
+U103,Brown Rice,4,BP,84.0
+U103,Burger,3,BP,182.0
+U103,Pizza,3,BP,368.0
+U103,Oats,3,BP,458.0
+U103,Fried Rice,5,BP,204.0
+U103,Salad,4,BP,268.0
+U104,Burger,3,BP,80.0
+U104,Boiled Eggs,4,BP,457.0
+U104,Fruits,3,BP,133.0
+U104,Oats,2,BP,351.0
+U104,Idli,2,BP,294.0
+U104,Fried Rice,4,BP,110.0
+U104,Salad,2,BP,444.0
+U104,Grilled Chicken,3,BP,127.0
+U104,Vegetable Curry,1,BP,198.0
+U104,Sprouts,5,BP,291.0
+U104,Dosa,3,BP,314.0
+U105,Fried Rice,3,Diabetes,213.0
+U105,Fruits,3,Diabetes,490.0
+U105,Soup,4,Diabetes,438.0
+U105,Chapati,3,Diabetes,242.0
+U105,Brown Rice,4,Diabetes,219.0
+U105,Smoothie,2,Diabetes,118.0
+U105,Sprouts,2,Diabetes,149.0
+U105,Fish Curry,5,Diabetes,135.0
+U105,Salad,2,Diabetes,134.0
+U106,Dosa,3,Diabetes,440.0
+U106,Sprouts,5,Diabetes,100.0
+U106,Idli,2,Diabetes,247.0
+U106,Salad,2,Diabetes,126.0
+U106,Curd,2,Diabetes,262.0
+U106,Soup,4,Diabetes,342.0
+U106,Fried Rice,1,Diabetes,426.0
+U106,Boiled Eggs,3,Diabetes,213.0
+U106,Fruits,2,Diabetes,95.0
+U106,Fish Curry,4,Diabetes,311.0
+U106,Sweets,5,Diabetes,463.0
+U106,Brown Rice,5,Diabetes,207.0
+U106,Grilled Chicken,1,Diabetes,316.0
+U106,Pizza,1,Diabetes,491.0
+U106,Vegetable Curry,2,Diabetes,142.0
+U107,Boiled Eggs,1,Diabetes,378.0
+U107,Fruits,5,Diabetes,212.0
+U107,Smoothie,1,Diabetes,91.0
+U107,Soup,1,Diabetes,181.0
+U107,Curd,4,Diabetes,494.0
+U107,Sprouts,2,Diabetes,127.0
+U107,Dosa,3,Diabetes,142.0
+U107,Idli,1,Diabetes,316.0
+U108,Pizza,2,Diabetes,175.0
+U108,Idli,3,Diabetes,223.0
+U108,Soup,4,Diabetes,156.0
+U108,Sweets,1,Diabetes,394.0
+U108,Oats,5,Diabetes,395.0
+U108,Smoothie,2,Diabetes,411.0
+U108,Sprouts,3,Diabetes,335.0
+U108,Dosa,4,Diabetes,361.0
+U108,Chapati,4,Diabetes,111.0
+U108,Vegetable Curry,1,Diabetes,223.0
+U109,Idli,5,BP,480.0
+U109,Smoothie,4,BP,256.0
+U109,Fried Rice,5,BP,337.0
+U109,Boiled Eggs,3,BP,278.0
+U109,Oats,3,BP,172.0
+U109,Pizza,1,BP,243.0
+U109,Soup,5,BP,192.0
+U109,Curd,1,BP,495.0
+U109,Vegetable Curry,3,BP,109.0
+U109,Burger,4,BP,351.0
+U110,Vegetable Curry,5,BP,488.0
+U110,Salad,4,BP,261.0
+U110,Boiled Eggs,2,BP,170.0
+U110,Burger,2,BP,383.0
+U110,Grilled Chicken,3,BP,492.0
+U110,Sweets,3,BP,382.0
+U110,Idli,1,BP,440.0
+U110,Soup,3,BP,370.0
+U110,Curd,5,BP,152.0
+U110,Oats,5,BP,176.0
+U110,Pizza,4,BP,357.0
+U111,Sweets,1,BP,249.0
+U111,Brown Rice,5,BP,183.0
+U111,Chapati,2,BP,254.0
+U111,Pizza,2,BP,490.0
+U111,Boiled Eggs,3,BP,110.0
+U111,Paneer,1,BP,155.0
+U111,Salad,5,BP,440.0
+U111,Oats,2,BP,476.0
+U111,Grilled Chicken,1,BP,349.0
+U111,Fish Curry,3,BP,117.0
+U112,Pizza,5,BP,435.0
+U112,Salad,5,BP,482.0
+U112,Sprouts,3,BP,194.0
+U112,Paneer,5,BP,497.0
+U112,Burger,2,BP,273.0
+U112,Chapati,3,BP,455.0
+U112,Dosa,3,BP,145.0
+U112,Curd,2,BP,453.0
+U112,Smoothie,1,BP,439.0
+U112,Sweets,5,BP,280.0
+U112,Boiled Eggs,5,BP,96.0
+U112,Vegetable Curry,2,BP,388.0
+U112,Idli,3,BP,494.0
+U112,Grilled Chicken,5,BP,193.0
+U113,Fruits,2,Diabetes,434.0
+U113,Sprouts,1,Diabetes,259.0
+U113,Chapati,3,Diabetes,482.0
+U113,Boiled Eggs,1,Diabetes,448.0
+U113,Curd,1,Diabetes,104.0
+U113,Vegetable Curry,4,Diabetes,304.0
+U113,Burger,4,Diabetes,165.0
+U113,Pizza,4,Diabetes,332.0
+U113,Brown Rice,4,Diabetes,259.0
+U113,Soup,5,Diabetes,272.0
+U113,Dosa,1,Diabetes,325.0
+U113,Fried Rice,5,Diabetes,413.0
+U113,Oats,2,Diabetes,163.0
+U113,Idli,4,Diabetes,117.0
+U113,Sweets,1,Diabetes,230.0
+U114,Grilled Chicken,5,Diabetes,394.0
+U114,Salad,4,Diabetes,440.0
+U114,Chapati,1,Diabetes,300.0
+U114,Sprouts,2,Diabetes,390.0
+U114,Vegetable Curry,4,Diabetes,160.0
+U114,Dosa,1,Diabetes,131.0
+U114,Smoothie,3,Diabetes,185.0
+U114,Burger,2,Diabetes,289.0
+U114,Curd,5,Diabetes,449.0
+U114,Brown Rice,5,Diabetes,215.0
+U114,Fish Curry,3,Diabetes,232.0
+U114,Fried Rice,2,Diabetes,129.0
+U114,Sweets,1,Diabetes,281.0
+U115,Brown Rice,4,BP,182.0
+U115,Curd,1,BP,93.0
+U115,Oats,2,BP,167.0
+U115,Idli,3,BP,121.0
+U115,Chapati,4,BP,139.0
+U115,Fruits,3,BP,481.0
+U115,Fried Rice,4,BP,321.0
+U115,Sprouts,4,BP,418.0
+U115,Soup,3,BP,126.0
+U115,Paneer,5,BP,278.0
+U116,Soup,1,Diabetes,123.0
+U116,Curd,3,Diabetes,493.0
+U116,Vegetable Curry,5,Diabetes,291.0
+U116,Dosa,5,Diabetes,196.0
+U116,Brown Rice,5,Diabetes,111.0
+U116,Fruits,4,Diabetes,499.0
+U116,Boiled Eggs,5,Diabetes,294.0
+U116,Idli,5,Diabetes,431.0
+U116,Fried Rice,4,Diabetes,373.0
+U116,Salad,2,Diabetes,323.0
+U116,Pizza,3,Diabetes,120.0
+U116,Oats,4,Diabetes,445.0
+U116,Chapati,1,Diabetes,337.0
+U117,Dosa,4,Diabetes,183.0
+U117,Vegetable Curry,2,Diabetes,384.0
+U117,Pizza,3,Diabetes,243.0
+U117,Smoothie,1,Diabetes,124.0
+U117,Fried Rice,4,Diabetes,364.0
+U117,Chapati,4,Diabetes,362.0
+U117,Oats,3,Diabetes,221.0
+U117,Sweets,5,Diabetes,314.0
+U117,Brown Rice,1,Diabetes,482.0
+U118,Idli,5,BP,256.0
+U118,Fruits,4,BP,215.0
+U118,Pizza,4,BP,415.0
+U118,Salad,4,BP,372.0
+U118,Fried Rice,5,BP,322.0
+U118,Paneer,1,BP,168.0
+U118,Soup,3,BP,286.0
+U118,Brown Rice,2,BP,396.0
+U118,Burger,5,BP,428.0
+U119,Soup,1,BP,252.0
+U119,Sprouts,3,BP,239.0
+U119,Boiled Eggs,3,BP,331.0
+U119,Brown Rice,1,BP,196.0
+U119,Sweets,2,BP,233.0
+U119,Dosa,4,BP,476.0
+U119,Fruits,3,BP,217.0
+U119,Vegetable Curry,4,BP,389.0
+U120,Dosa,5,Diabetes,286.0
+U120,Smoothie,2,Diabetes,479.0
+U120,Idli,5,Diabetes,371.0
+U120,Sweets,1,Diabetes,168.0
+U120,Curd,2,Diabetes,182.0
+U120,Burger,1,Diabetes,207.0
+U120,Oats,1,Diabetes,313.0
+U120,Grilled Chicken,1,Diabetes,264.0
+U120,Chapati,2,Diabetes,220.0
+U120,Brown Rice,3,Diabetes,317.0
+U120,Fruits,5,Diabetes,283.0
+U121,Boiled Eggs,5,Diabetes,259.0
+U121,Curd,3,Diabetes,163.0
+U121,Sweets,3,Diabetes,463.0
+U121,Dosa,1,Diabetes,225.0
+U121,Vegetable Curry,1,Diabetes,277.0
+U121,Idli,1,Diabetes,163.0
+U121,Fish Curry,5,Diabetes,479.0
+U121,Paneer,2,Diabetes,193.0
+U122,Grilled Chicken,2,Diabetes,209.0
+U122,Idli,5,Diabetes,492.0
+U122,Fried Rice,3,Diabetes,444.0
+U122,Oats,3,Diabetes,296.0
+U122,Burger,4,Diabetes,258.0
+U122,Boiled Eggs,4,Diabetes,209.0
+U122,Chapati,2,Diabetes,318.0
+U122,Sprouts,3,Diabetes,426.0
+U122,Pizza,5,Diabetes,399.0
+U122,Paneer,4,Diabetes,379.0
+U122,Sweets,1,Diabetes,83.0
+U123,Paneer,2,BP,344.0
+U123,Salad,2,BP,109.0
+U123,Sweets,5,BP,286.0
+U123,Chapati,3,BP,428.0
+U123,Sprouts,2,BP,449.0
+U123,Fruits,1,BP,415.0
+U123,Burger,4,BP,231.0
+U123,Vegetable Curry,3,BP,294.0
+U123,Dosa,4,BP,278.0
+U123,Curd,1,BP,378.0
+U123,Idli,5,BP,497.0
+U123,Pizza,2,BP,255.0
+U124,Curd,2,Diabetes,261.0
+U124,Fried Rice,2,Diabetes,461.0
+U124,Paneer,3,Diabetes,295.0
+U124,Vegetable Curry,3,Diabetes,270.0
+U124,Pizza,3,Diabetes,379.0
+U124,Fruits,3,Diabetes,317.0
+U124,Brown Rice,1,Diabetes,320.0
+U124,Boiled Eggs,1,Diabetes,404.0
+U124,Chapati,5,Diabetes,377.0
+U124,Dosa,5,Diabetes,116.0
+U124,Grilled Chicken,4,Diabetes,179.0
+U124,Fish Curry,5,Diabetes,141.0
+U124,Sweets,4,Diabetes,351.0
+U124,Soup,3,Diabetes,291.0
+U124,Oats,1,Diabetes,157.0
+U125,Sprouts,2,Diabetes,240.0
+U125,Idli,1,Diabetes,82.0
+U125,Dosa,4,Diabetes,220.0
+U125,Fruits,2,Diabetes,469.0
+U125,Fish Curry,2,Diabetes,375.0
+U125,Pizza,2,Diabetes,330.0
+U125,Curd,1,Diabetes,146.0
+U125,Chapati,5,Diabetes,302.0
+U125,Brown Rice,4,Diabetes,286.0
+U125,Boiled Eggs,4,Diabetes,324.0
+U125,Vegetable Curry,4,Diabetes,82.0
+U126,Curd,3,Diabetes,239.0
+U126,Oats,2,Diabetes,132.0
+U126,Sprouts,4,Diabetes,337.0
+U126,Fried Rice,5,Diabetes,236.0
+U126,Smoothie,2,Diabetes,113.0
+U126,Pizza,1,Diabetes,232.0
+U126,Burger,3,Diabetes,313.0
+U126,Dosa,5,Diabetes,385.0
+U126,Idli,5,Diabetes,252.0
+U126,Salad,4,Diabetes,431.0
+U126,Fish Curry,2,Diabetes,255.0
+U127,Smoothie,1,BP,267.0
+U127,Vegetable Curry,1,BP,272.0
+U127,Soup,3,BP,474.0
+U127,Oats,5,BP,399.0
+U127,Boiled Eggs,1,BP,384.0
+U127,Salad,1,BP,418.0
+U127,Curd,1,BP,414.0
+U127,Chapati,1,BP,104.0
+U127,Dosa,1,BP,293.0
+U127,Fried Rice,4,BP,274.0
+U127,Paneer,1,BP,360.0
+U127,Grilled Chicken,3,BP,322.0
+U127,Burger,2,BP,185.0
+U128,Idli,1,Diabetes,481.0
+U128,Salad,1,Diabetes,334.0
+U128,Fried Rice,2,Diabetes,391.0
+U128,Grilled Chicken,2,Diabetes,478.0
+U128,Fruits,3,Diabetes,347.0
+U128,Smoothie,2,Diabetes,263.0
+U128,Fish Curry,4,Diabetes,231.0
+U128,Brown Rice,2,Diabetes,100.0
+U128,Burger,5,Diabetes,334.0
+U128,Paneer,2,Diabetes,432.0
+U128,Soup,4,Diabetes,249.0
+U128,Sweets,2,Diabetes,81.0
+U129,Salad,1,Diabetes,211.0
+U129,Pizza,2,Diabetes,313.0
+U129,Sweets,3,Diabetes,215.0
+U129,Fruits,4,Diabetes,105.0
+U129,Chapati,1,Diabetes,496.0
+U129,Soup,2,Diabetes,100.0
+U129,Grilled Chicken,3,Diabetes,264.0
+U129,Brown Rice,3,Diabetes,298.0
+U129,Curd,1,Diabetes,128.0
+U130,Fruits,1,Diabetes,270.0
+U130,Vegetable Curry,3,Diabetes,173.0
+U130,Sprouts,1,Diabetes,285.0
+U130,Curd,4,Diabetes,313.0
+U130,Dosa,3,Diabetes,277.0
+U130,Paneer,4,Diabetes,489.0
+U130,Fish Curry,4,Diabetes,412.0
+U130,Fried Rice,2,Diabetes,137.0
+U131,Vegetable Curry,3,Diabetes,393.0
+U131,Salad,1,Diabetes,430.0
+U131,Idli,2,Diabetes,327.0
+U131,Sweets,4,Diabetes,137.0
+U131,Dosa,4,Diabetes,305.0
+U131,Chapati,1,Diabetes,112.0
+U131,Paneer,3,Diabetes,415.0
+U131,Smoothie,3,Diabetes,86.0
+U132,Fried Rice,1,Diabetes,409.0
+U132,Fish Curry,2,Diabetes,338.0
+U132,Salad,4,Diabetes,333.0
+U132,Idli,2,Diabetes,118.0
+U132,Boiled Eggs,4,Diabetes,244.0
+U132,Sweets,2,Diabetes,249.0
+U132,Vegetable Curry,3,Diabetes,105.0
+U132,Sprouts,5,Diabetes,194.0
+U132,Soup,5,Diabetes,409.0
+U132,Curd,4,Diabetes,286.0
+U132,Smoothie,2,Diabetes,120.0
+U132,Chapati,4,Diabetes,307.0
+U132,Oats,5,Diabetes,309.0
+U133,Dosa,5,Diabetes,406.0
+U133,Sprouts,3,Diabetes,340.0
+U133,Salad,5,Diabetes,185.0
+U133,Sweets,4,Diabetes,254.0
+U133,Oats,3,Diabetes,107.0
+U133,Brown Rice,2,Diabetes,312.0
+U133,Smoothie,3,Diabetes,366.0
+U133,Idli,5,Diabetes,387.0
+U133,Fried Rice,4,Diabetes,446.0
+U133,Grilled Chicken,3,Diabetes,446.0
+U133,Pizza,4,Diabetes,138.0
+U133,Curd,1,Diabetes,468.0
+U133,Fish Curry,2,Diabetes,81.0
+U133,Soup,3,Diabetes,261.0
+U133,Fruits,3,Diabetes,360.0
+U134,Brown Rice,2,BP,141.0
+U134,Vegetable Curry,4,BP,190.0
+U134,Sweets,4,BP,480.0
+U134,Fruits,2,BP,446.0
+U134,Idli,3,BP,135.0
+U134,Fish Curry,4,BP,103.0
+U134,Fried Rice,5,BP,143.0
+U134,Paneer,4,BP,314.0
+U134,Salad,5,BP,338.0
+U135,Oats,5,Diabetes,390.0
+U135,Fried Rice,3,Diabetes,338.0
+U135,Brown Rice,4,Diabetes,294.0
+U135,Idli,5,Diabetes,434.0
+U135,Sweets,2,Diabetes,220.0
+U135,Dosa,4,Diabetes,255.0
+U135,Grilled Chicken,3,Diabetes,311.0
+U135,Soup,2,Diabetes,150.0
+U135,Chapati,4,Diabetes,388.0
+U135,Paneer,5,Diabetes,233.0
+U135,Curd,5,Diabetes,240.0
+U135,Sprouts,5,Diabetes,403.0
+U135,Burger,2,Diabetes,182.0
+U135,Salad,2,Diabetes,399.0
+U135,Vegetable Curry,3,Diabetes,431.0
+U136,Vegetable Curry,5,BP,421.0
+U136,Fried Rice,4,BP,425.0
+U136,Burger,5,BP,226.0
+U136,Sprouts,4,BP,493.0
+U136,Salad,1,BP,347.0
+U136,Soup,1,BP,92.0
+U136,Fish Curry,4,BP,154.0
+U136,Grilled Chicken,1,BP,423.0
+U136,Boiled Eggs,1,BP,182.0
+U136,Paneer,3,BP,464.0
+U137,Grilled Chicken,2,Diabetes,460.0
+U137,Fruits,5,Diabetes,279.0
+U137,Brown Rice,2,Diabetes,341.0
+U137,Paneer,3,Diabetes,434.0
+U137,Smoothie,1,Diabetes,275.0
+U137,Soup,4,Diabetes,293.0
+U137,Fish Curry,3,Diabetes,362.0
+U137,Oats,1,Diabetes,86.0
+U137,Vegetable Curry,3,Diabetes,183.0
+U137,Boiled Eggs,5,Diabetes,479.0
+U137,Burger,4,Diabetes,195.0
+U137,Idli,3,Diabetes,466.0
+U138,Paneer,4,Diabetes,222.0
+U138,Dosa,5,Diabetes,215.0
+U138,Vegetable Curry,2,Diabetes,162.0
+U138,Chapati,5,Diabetes,210.0
+U138,Burger,1,Diabetes,249.0
+U138,Fried Rice,4,Diabetes,443.0
+U138,Curd,2,Diabetes,100.0
+U138,Grilled Chicken,2,Diabetes,245.0
+U138,Brown Rice,5,Diabetes,106.0
+U138,Smoothie,5,Diabetes,418.0
+U138,Oats,3,Diabetes,331.0
+U139,Sprouts,5,BP,354.0
+U139,Fried Rice,4,BP,127.0
+U139,Boiled Eggs,3,BP,193.0
+U139,Vegetable Curry,2,BP,419.0
+U139,Chapati,3,BP,249.0
+U139,Soup,3,BP,230.0
+U139,Grilled Chicken,2,BP,465.0
+U139,Sweets,5,BP,351.0
+U139,Smoothie,4,BP,367.0
+U140,Curd,4,Diabetes,211.0
+U140,Dosa,5,Diabetes,450.0
+U140,Boiled Eggs,3,Diabetes,92.0
+U140,Burger,5,Diabetes,500.0
+U140,Brown Rice,3,Diabetes,343.0
+U140,Sprouts,5,Diabetes,308.0
+U140,Vegetable Curry,4,Diabetes,102.0
+U140,Smoothie,3,Diabetes,413.0
+U140,Sweets,2,Diabetes,244.0
+U141,Vegetable Curry,4,Diabetes,133.0
+U141,Burger,2,Diabetes,355.0
+U141,Pizza,4,Diabetes,411.0
+U141,Oats,1,Diabetes,462.0
+U141,Chapati,2,Diabetes,92.0
+U141,Salad,4,Diabetes,447.0
+U141,Sprouts,3,Diabetes,99.0
+U141,Idli,1,Diabetes,117.0
+U141,Dosa,1,Diabetes,171.0
+U142,Pizza,3,BP,88.0
+U142,Boiled Eggs,4,BP,424.0
+U142,Grilled Chicken,1,BP,353.0
+U142,Idli,1,BP,408.0
+U142,Soup,5,BP,112.0
+U142,Fish Curry,5,BP,103.0
+U142,Sprouts,1,BP,263.0
+U142,Smoothie,5,BP,134.0
+U142,Sweets,3,BP,482.0
+U143,Paneer,2,BP,462.0
+U143,Dosa,4,BP,487.0
+U143,Soup,5,BP,231.0
+U143,Burger,2,BP,232.0
+U143,Oats,3,BP,85.0
+U143,Boiled Eggs,5,BP,364.0
+U143,Chapati,2,BP,143.0
+U143,Grilled Chicken,1,BP,82.0
+U143,Salad,5,BP,385.0
+U144,Paneer,2,BP,174.0
+U144,Smoothie,2,BP,395.0
+U144,Curd,3,BP,179.0
+U144,Pizza,1,BP,172.0
+U144,Idli,5,BP,107.0
+U144,Dosa,5,BP,316.0
+U144,Sprouts,5,BP,117.0
+U144,Grilled Chicken,3,BP,423.0
+U144,Chapati,1,BP,208.0
+U145,Pizza,1,Diabetes,179.0
+U145,Sweets,3,Diabetes,328.0
+U145,Sprouts,4,Diabetes,248.0
+U145,Curd,5,Diabetes,417.0
+U145,Fruits,3,Diabetes,435.0
+U145,Burger,5,Diabetes,158.0
+U145,Dosa,5,Diabetes,370.0
+U145,Salad,3,Diabetes,493.0
+U145,Brown Rice,3,Diabetes,299.0
+U145,Fish Curry,2,Diabetes,82.0
+U145,Paneer,3,Diabetes,206.0
+U146,Grilled Chicken,5,Diabetes,121.0
+U146,Curd,3,Diabetes,151.0
+U146,Fruits,5,Diabetes,180.0
+U146,Sprouts,3,Diabetes,455.0
+U146,Sweets,1,Diabetes,452.0
+U146,Boiled Eggs,1,Diabetes,89.0
+U146,Dosa,5,Diabetes,403.0
+U146,Vegetable Curry,1,Diabetes,496.0
+U146,Burger,5,Diabetes,376.0
+U146,Idli,4,Diabetes,473.0
+U146,Fish Curry,5,Diabetes,188.0
+U146,Brown Rice,1,Diabetes,362.0
+U146,Chapati,3,Diabetes,358.0
+U146,Soup,5,Diabetes,321.0
+U147,Soup,5,Diabetes,430.0
+U147,Boiled Eggs,2,Diabetes,467.0
+U147,Paneer,5,Diabetes,151.0
+U147,Fruits,4,Diabetes,161.0
+U147,Dosa,2,Diabetes,369.0
+U147,Grilled Chicken,5,Diabetes,417.0
+U147,Sweets,2,Diabetes,456.0
+U147,Brown Rice,4,Diabetes,263.0
+U147,Smoothie,1,Diabetes,192.0
+U147,Vegetable Curry,4,Diabetes,198.0
+U147,Idli,1,Diabetes,215.0
+U147,Oats,3,Diabetes,199.0
+U147,Salad,1,Diabetes,422.0
+U148,Soup,4,Diabetes,414.0
+U148,Sweets,4,Diabetes,267.0
+U148,Dosa,5,Diabetes,414.0
+U148,Brown Rice,1,Diabetes,344.0
+U148,Fried Rice,3,Diabetes,272.0
+U148,Sprouts,2,Diabetes,344.0
+U148,Vegetable Curry,4,Diabetes,260.0
+U148,Pizza,3,Diabetes,329.0
+U148,Curd,4,Diabetes,389.0
+U148,Grilled Chicken,1,Diabetes,336.0
+U148,Fruits,2,Diabetes,305.0
+U148,Paneer,2,Diabetes,197.0
+U148,Chapati,1,Diabetes,343.0
+U149,Fruits,4,BP,325.0
+U149,Vegetable Curry,2,BP,382.0
+U149,Pizza,2,BP,411.0
+U149,Curd,4,BP,91.0
+U149,Salad,2,BP,102.0
+U149,Sprouts,2,BP,373.0
+U149,Sweets,5,BP,162.0
+U149,Smoothie,2,BP,402.0
+U149,Burger,5,BP,100.0
+U149,Brown Rice,5,BP,155.0
+U149,Boiled Eggs,1,BP,165.0
+U150,Fried Rice,2,BP,192.0
+U150,Soup,4,BP,387.0
+U150,Oats,2,BP,486.0
+U150,Paneer,5,BP,500.0
+U150,Chapati,2,BP,399.0
+U150,Salad,5,BP,215.0
+U150,Boiled Eggs,2,BP,450.0
+U150,Fish Curry,3,BP,312.0
+U150,Idli,5,BP,382.0
+U150,Curd,1,BP,197.0
+U151,Fruits,4,BP,417.0
+U151,Salad,2,BP,388.0
+U151,Oats,5,BP,80.0
+U151,Smoothie,4,BP,347.0
+U151,Idli,4,BP,269.0
+U151,Sweets,1,BP,437.0
+U151,Chapati,5,BP,299.0
+U151,Paneer,2,BP,490.0
+U151,Brown Rice,4,BP,484.0
+U151,Dosa,4,BP,259.0
+U151,Boiled Eggs,5,BP,491.0
+U151,Burger,5,BP,130.0
+U151,Curd,4,BP,148.0
+U151,Grilled Chicken,3,BP,324.0
+U152,Paneer,5,Diabetes,347.0
+U152,Burger,1,Diabetes,346.0
+U152,Idli,1,Diabetes,272.0
+U152,Grilled Chicken,2,Diabetes,432.0
+U152,Smoothie,3,Diabetes,289.0
+U152,Oats,3,Diabetes,134.0
+U152,Curd,2,Diabetes,298.0
+U152,Pizza,5,Diabetes,209.0
+U152,Dosa,3,Diabetes,354.0
+U153,Fish Curry,3,BP,237.0
+U153,Grilled Chicken,5,BP,256.0
+U153,Soup,4,BP,456.0
+U153,Smoothie,2,BP,417.0
+U153,Idli,1,BP,462.0
+U153,Pizza,2,BP,308.0
+U153,Burger,2,BP,131.0
+U153,Dosa,2,BP,340.0
+U153,Boiled Eggs,4,BP,482.0
+U153,Chapati,3,BP,490.0
+U153,Vegetable Curry,5,BP,394.0
+U153,Sweets,1,BP,162.0
+U153,Curd,4,BP,405.0
+U154,Fruits,5,Diabetes,99.0
+U154,Sweets,4,Diabetes,285.0
+U154,Idli,5,Diabetes,415.0
+U154,Chapati,5,Diabetes,226.0
+U154,Fried Rice,5,Diabetes,109.0
+U154,Fish Curry,2,Diabetes,407.0
+U154,Salad,4,Diabetes,304.0
+U154,Vegetable Curry,1,Diabetes,183.0
+U154,Brown Rice,5,Diabetes,226.0
+U155,Fish Curry,2,Diabetes,415.0
+U155,Fried Rice,1,Diabetes,160.0
+U155,Pizza,1,Diabetes,221.0
+U155,Boiled Eggs,4,Diabetes,260.0
+U155,Vegetable Curry,4,Diabetes,287.0
+U155,Sprouts,5,Diabetes,182.0
+U155,Oats,5,Diabetes,87.0
+U155,Sweets,1,Diabetes,126.0
+U156,Curd,5,BP,117.0
+U156,Grilled Chicken,5,BP,230.0
+U156,Boiled Eggs,3,BP,139.0
+U156,Smoothie,5,BP,211.0
+U156,Dosa,5,BP,496.0
+U156,Sweets,5,BP,208.0
+U156,Fried Rice,4,BP,273.0
+U156,Paneer,5,BP,327.0
+U156,Oats,2,BP,467.0
+U156,Fruits,3,BP,477.0
+U156,Chapati,4,BP,428.0
+U156,Idli,4,BP,380.0
+U156,Brown Rice,1,BP,326.0
+U157,Chapati,3,Diabetes,127.0
+U157,Soup,4,Diabetes,424.0
+U157,Boiled Eggs,3,Diabetes,118.0
+U157,Burger,5,Diabetes,171.0
+U157,Sprouts,4,Diabetes,240.0
+U157,Smoothie,3,Diabetes,191.0
+U157,Vegetable Curry,5,Diabetes,217.0
+U157,Grilled Chicken,2,Diabetes,462.0
+U157,Pizza,2,Diabetes,335.0
+U157,Oats,2,Diabetes,200.0
+U157,Fruits,2,Diabetes,215.0
+U157,Salad,2,Diabetes,197.0
+U158,Fish Curry,1,Diabetes,471.0
+U158,Curd,5,Diabetes,101.0
+U158,Fruits,4,Diabetes,270.0
+U158,Salad,5,Diabetes,241.0
+U158,Fried Rice,4,Diabetes,374.0
+U158,Dosa,3,Diabetes,331.0
+U158,Brown Rice,2,Diabetes,471.0
+U158,Sprouts,5,Diabetes,223.0
+U158,Soup,4,Diabetes,193.0
+U158,Boiled Eggs,5,Diabetes,145.0
+U158,Paneer,1,Diabetes,349.0
+U159,Burger,1,BP,86.0
+U159,Brown Rice,2,BP,274.0
+U159,Fried Rice,5,BP,131.0
+U159,Curd,3,BP,265.0
+U159,Soup,5,BP,212.0
+U159,Idli,2,BP,360.0
+U159,Sprouts,3,BP,201.0
+U159,Sweets,3,BP,321.0
+U159,Chapati,5,BP,255.0
+U159,Boiled Eggs,3,BP,174.0
+U159,Pizza,4,BP,297.0
+U159,Grilled Chicken,2,BP,294.0
+U159,Dosa,3,BP,266.0
+U159,Fish Curry,4,BP,223.0
+U159,Vegetable Curry,4,BP,172.0
+U160,Salad,1,Diabetes,170.0
+U160,Grilled Chicken,4,Diabetes,335.0
+U160,Boiled Eggs,2,Diabetes,402.0
+U160,Idli,5,Diabetes,353.0
+U160,Soup,3,Diabetes,482.0
+U160,Fish Curry,4,Diabetes,233.0
+U160,Chapati,3,Diabetes,367.0
+U160,Sweets,5,Diabetes,104.0
+U160,Curd,4,Diabetes,130.0
+U160,Fried Rice,2,Diabetes,110.0
+U160,Burger,2,Diabetes,496.0
+U161,Salad,5,BP,181.0
+U161,Dosa,5,BP,374.0
+U161,Sprouts,5,BP,169.0
+U161,Grilled Chicken,3,BP,261.0
+U161,Curd,3,BP,424.0
+U161,Vegetable Curry,5,BP,329.0
+U161,Fried Rice,4,BP,120.0
+U161,Idli,4,BP,394.0
+U161,Fruits,3,BP,317.0
+U161,Pizza,2,BP,165.0
+U161,Oats,3,BP,295.0
+U161,Smoothie,5,BP,372.0
+U161,Brown Rice,4,BP,116.0
+U161,Chapati,1,BP,162.0
+U161,Burger,3,BP,196.0
+U162,Paneer,2,BP,174.0
+U162,Grilled Chicken,1,BP,144.0
+U162,Soup,2,BP,418.0
+U162,Pizza,3,BP,460.0
+U162,Dosa,1,BP,187.0
+U162,Burger,2,BP,283.0
+U162,Idli,1,BP,128.0
+U162,Vegetable Curry,1,BP,322.0
+U162,Curd,5,BP,107.0
+U162,Fish Curry,1,BP,474.0
+U162,Fried Rice,4,BP,348.0
+U162,Boiled Eggs,1,BP,133.0
+U162,Smoothie,3,BP,396.0
+U163,Soup,5,Diabetes,167.0
+U163,Paneer,1,Diabetes,97.0
+U163,Boiled Eggs,3,Diabetes,246.0
+U163,Burger,4,Diabetes,319.0
+U163,Pizza,5,Diabetes,219.0
+U163,Fried Rice,5,Diabetes,307.0
+U163,Sprouts,2,Diabetes,437.0
+U163,Chapati,5,Diabetes,170.0
+U163,Fish Curry,5,Diabetes,385.0
+U164,Fried Rice,2,BP,235.0
+U164,Burger,1,BP,80.0
+U164,Paneer,5,BP,497.0
+U164,Curd,2,BP,256.0
+U164,Sweets,3,BP,320.0
+U164,Grilled Chicken,5,BP,84.0
+U164,Salad,4,BP,466.0
+U164,Soup,4,BP,233.0
+U164,Brown Rice,1,BP,472.0
+U164,Boiled Eggs,4,BP,488.0
+U164,Fruits,3,BP,385.0
+U164,Vegetable Curry,2,BP,487.0
+U164,Smoothie,1,BP,360.0
+U164,Chapati,3,BP,176.0
+U165,Soup,5,BP,494.0
+U165,Boiled Eggs,3,BP,291.0
+U165,Vegetable Curry,2,BP,115.0
+U165,Fish Curry,2,BP,149.0
+U165,Fried Rice,3,BP,136.0
+U165,Salad,4,BP,396.0
+U165,Fruits,4,BP,219.0
+U165,Brown Rice,5,BP,331.0
+U165,Smoothie,2,BP,244.0
+U165,Sprouts,1,BP,157.0
+U165,Dosa,1,BP,353.0
+U165,Grilled Chicken,1,BP,175.0
+U165,Idli,1,BP,224.0
+U165,Chapati,3,BP,144.0
+U166,Boiled Eggs,3,BP,482.0
+U166,Chapati,4,BP,270.0
+U166,Fruits,4,BP,436.0
+U166,Oats,1,BP,249.0
+U166,Sweets,1,BP,464.0
+U166,Salad,2,BP,108.0
+U166,Vegetable Curry,3,BP,477.0
+U166,Smoothie,4,BP,116.0
+U167,Smoothie,2,BP,457.0
+U167,Grilled Chicken,1,BP,181.0
+U167,Soup,4,BP,456.0
+U167,Oats,1,BP,346.0
+U167,Salad,2,BP,322.0
+U167,Burger,4,BP,428.0
+U167,Curd,3,BP,245.0
+U167,Sweets,2,BP,402.0
+U167,Fish Curry,1,BP,461.0
+U167,Boiled Eggs,5,BP,346.0
+U168,Sweets,1,Diabetes,165.0
+U168,Paneer,3,Diabetes,379.0
+U168,Smoothie,1,Diabetes,282.0
+U168,Curd,2,Diabetes,84.0
+U168,Brown Rice,1,Diabetes,377.0
+U168,Idli,4,Diabetes,432.0
+U168,Sprouts,5,Diabetes,159.0
+U168,Salad,3,Diabetes,474.0
+U168,Fish Curry,1,Diabetes,207.0
+U168,Soup,2,Diabetes,335.0
+U168,Burger,1,Diabetes,431.0
+U168,Vegetable Curry,5,Diabetes,253.0
+U169,Curd,5,Diabetes,483.0
+U169,Fruits,3,Diabetes,492.0
+U169,Burger,4,Diabetes,455.0
+U169,Salad,2,Diabetes,90.0
+U169,Pizza,4,Diabetes,263.0
+U169,Boiled Eggs,2,Diabetes,208.0
+U169,Fried Rice,1,Diabetes,328.0
+U169,Vegetable Curry,4,Diabetes,366.0
+U170,Smoothie,3,BP,357.0
+U170,Pizza,3,BP,312.0
+U170,Vegetable Curry,1,BP,477.0
+U170,Curd,5,BP,274.0
+U170,Sprouts,2,BP,89.0
+U170,Fried Rice,5,BP,266.0
+U170,Boiled Eggs,5,BP,202.0
+U170,Fruits,3,BP,449.0
+U170,Paneer,1,BP,417.0
+U170,Grilled Chicken,5,BP,499.0
+U170,Chapati,4,BP,177.0
+U170,Brown Rice,5,BP,429.0
+U170,Dosa,4,BP,472.0
+U170,Salad,5,BP,158.0
+U170,Idli,5,BP,224.0
+U171,Sprouts,1,BP,96.0
+U171,Salad,5,BP,408.0
+U171,Pizza,4,BP,416.0
+U171,Fried Rice,4,BP,349.0
+U171,Chapati,5,BP,439.0
+U171,Oats,5,BP,211.0
+U171,Idli,1,BP,267.0
+U171,Sweets,2,BP,390.0
+U171,Soup,1,BP,86.0
+U171,Dosa,2,BP,415.0
+U171,Burger,4,BP,120.0
+U171,Brown Rice,4,BP,490.0
+U171,Boiled Eggs,1,BP,264.0
+U171,Grilled Chicken,5,BP,460.0
+U172,Brown Rice,5,BP,277.0
+U172,Grilled Chicken,2,BP,178.0
+U172,Fried Rice,5,BP,416.0
+U172,Fish Curry,2,BP,371.0
+U172,Chapati,2,BP,365.0
+U172,Idli,5,BP,292.0
+U172,Fruits,1,BP,472.0
+U172,Burger,5,BP,263.0
+U172,Salad,4,BP,439.0
+U172,Pizza,4,BP,133.0
+U172,Soup,2,BP,485.0
+U172,Paneer,2,BP,361.0
+U172,Curd,4,BP,338.0
+U173,Burger,3,BP,391.0
+U173,Dosa,2,BP,368.0
+U173,Curd,5,BP,189.0
+U173,Sprouts,4,BP,472.0
+U173,Fried Rice,5,BP,461.0
+U173,Idli,3,BP,264.0
+U173,Vegetable Curry,4,BP,309.0
+U173,Smoothie,4,BP,80.0
+U173,Sweets,1,BP,225.0
+U173,Soup,5,BP,88.0
+U174,Oats,5,Diabetes,372.0
+U174,Paneer,2,Diabetes,128.0
+U174,Boiled Eggs,1,Diabetes,315.0
+U174,Smoothie,3,Diabetes,159.0
+U174,Sprouts,2,Diabetes,215.0
+U174,Fish Curry,3,Diabetes,378.0
+U174,Soup,2,Diabetes,199.0
+U174,Curd,3,Diabetes,495.0
+U174,Fruits,3,Diabetes,127.0
+U174,Grilled Chicken,5,Diabetes,284.0
+U174,Sweets,5,Diabetes,191.0
+U174,Pizza,1,Diabetes,450.0
+U175,Vegetable Curry,4,BP,141.0
+U175,Sweets,2,BP,462.0
+U175,Salad,5,BP,85.0
+U175,Paneer,4,BP,107.0
+U175,Brown Rice,3,BP,348.0
+U175,Curd,1,BP,243.0
+U175,Soup,5,BP,369.0
+U175,Fried Rice,2,BP,247.0
+U175,Smoothie,5,BP,437.0
+U175,Pizza,2,BP,158.0
+U175,Oats,1,BP,424.0
+U175,Fish Curry,4,BP,308.0
+U175,Grilled Chicken,5,BP,374.0
+U175,Dosa,5,BP,126.0
+U175,Burger,2,BP,301.0
+U176,Fruits,4,BP,476.0
+U176,Fish Curry,2,BP,470.0
+U176,Sprouts,2,BP,326.0
+U176,Chapati,5,BP,181.0
+U176,Sweets,4,BP,282.0
+U176,Paneer,5,BP,180.0
+U176,Curd,5,BP,395.0
+U176,Oats,5,BP,206.0
+U176,Grilled Chicken,2,BP,116.0
+U176,Smoothie,3,BP,477.0
+U176,Pizza,4,BP,245.0
+U176,Brown Rice,5,BP,125.0
+U176,Burger,1,BP,423.0
+U176,Dosa,4,BP,296.0
+U177,Smoothie,2,BP,182.0
+U177,Sprouts,3,BP,159.0
+U177,Curd,1,BP,137.0
+U177,Oats,1,BP,204.0
+U177,Paneer,5,BP,155.0
+U177,Chapati,3,BP,87.0
+U177,Vegetable Curry,3,BP,435.0
+U177,Sweets,1,BP,236.0
+U177,Boiled Eggs,4,BP,321.0
+U177,Soup,1,BP,249.0
+U177,Dosa,2,BP,458.0
+U177,Burger,5,BP,188.0
+U177,Fried Rice,2,BP,359.0
+U178,Fish Curry,1,BP,114.0
+U178,Fruits,4,BP,418.0
+U178,Oats,3,BP,419.0
+U178,Soup,3,BP,135.0
+U178,Brown Rice,1,BP,229.0
+U178,Pizza,4,BP,198.0
+U178,Chapati,4,BP,340.0
+U178,Burger,1,BP,241.0
+U178,Dosa,4,BP,385.0
+U178,Salad,5,BP,125.0
+U178,Paneer,2,BP,181.0
+U178,Curd,5,BP,314.0
+U178,Fried Rice,5,BP,444.0
+U178,Sprouts,1,BP,100.0
+U178,Vegetable Curry,2,BP,351.0
+U179,Sweets,1,BP,400.0
+U179,Soup,3,BP,278.0
+U179,Vegetable Curry,1,BP,364.0
+U179,Oats,3,BP,195.0
+U179,Curd,2,BP,254.0
+U179,Sprouts,4,BP,416.0
+U179,Burger,2,BP,124.0
+U179,Idli,4,BP,346.0
+U179,Dosa,5,BP,400.0
+U179,Fruits,2,BP,293.0
+U179,Salad,2,BP,373.0
+U179,Grilled Chicken,2,BP,298.0
+U179,Fish Curry,3,BP,389.0
+U180,Burger,2,BP,242.0
+U180,Fruits,1,BP,365.0
+U180,Smoothie,5,BP,448.0
+U180,Pizza,1,BP,174.0
+U180,Fish Curry,3,BP,154.0
+U180,Idli,1,BP,471.0
+U180,Chapati,3,BP,291.0
+U180,Fried Rice,4,BP,235.0
+U180,Curd,4,BP,461.0
+U180,Grilled Chicken,3,BP,157.0
+U180,Dosa,2,BP,134.0
+U180,Sweets,2,BP,174.0
+U180,Paneer,1,BP,470.0
+U180,Vegetable Curry,5,BP,395.0
+U180,Soup,3,BP,390.0
+U181,Boiled Eggs,2,Diabetes,278.0
+U181,Oats,4,Diabetes,322.0
+U181,Curd,2,Diabetes,163.0
+U181,Chapati,2,Diabetes,195.0
+U181,Sweets,1,Diabetes,289.0
+U181,Fried Rice,1,Diabetes,218.0
+U181,Grilled Chicken,4,Diabetes,193.0
+U181,Paneer,2,Diabetes,467.0
+U181,Fish Curry,2,Diabetes,113.0
+U181,Sprouts,2,Diabetes,304.0
+U181,Vegetable Curry,5,Diabetes,330.0
+U182,Boiled Eggs,4,BP,313.0
+U182,Idli,1,BP,205.0
+U182,Soup,5,BP,355.0
+U182,Brown Rice,4,BP,456.0
+U182,Burger,1,BP,365.0
+U182,Curd,4,BP,344.0
+U182,Vegetable Curry,1,BP,177.0
+U182,Smoothie,3,BP,305.0
+U182,Paneer,4,BP,235.0
+U182,Dosa,3,BP,316.0
+U182,Sprouts,2,BP,296.0
+U182,Grilled Chicken,3,BP,393.0
+U182,Oats,1,BP,433.0
+U182,Fruits,5,BP,152.0
+U182,Fish Curry,4,BP,410.0
+U183,Fried Rice,2,BP,312.0
+U183,Salad,5,BP,444.0
+U183,Vegetable Curry,2,BP,312.0
+U183,Fruits,1,BP,208.0
+U183,Soup,3,BP,434.0
+U183,Smoothie,2,BP,447.0
+U183,Burger,1,BP,126.0
+U183,Boiled Eggs,1,BP,441.0
+U183,Oats,4,BP,404.0
+U184,Fried Rice,3,BP,369.0
+U184,Soup,2,BP,163.0
+U184,Fish Curry,2,BP,171.0
+U184,Vegetable Curry,1,BP,294.0
+U184,Pizza,3,BP,238.0
+U184,Grilled Chicken,4,BP,227.0
+U184,Smoothie,2,BP,140.0
+U184,Oats,2,BP,183.0
+U184,Chapati,1,BP,398.0
+U185,Dosa,4,BP,312.0
+U185,Sweets,4,BP,306.0
+U185,Pizza,1,BP,387.0
+U185,Oats,5,BP,83.0
+U185,Burger,2,BP,360.0
+U185,Salad,3,BP,397.0
+U185,Fish Curry,5,BP,499.0
+U185,Paneer,2,BP,105.0
+U186,Brown Rice,1,Diabetes,105.0
+U186,Curd,1,Diabetes,293.0
+U186,Fish Curry,2,Diabetes,162.0
+U186,Fruits,3,Diabetes,392.0
+U186,Burger,5,Diabetes,373.0
+U186,Sprouts,5,Diabetes,170.0
+U186,Paneer,4,Diabetes,463.0
+U186,Idli,5,Diabetes,264.0
+U186,Fried Rice,1,Diabetes,127.0
+U186,Vegetable Curry,3,Diabetes,245.0
+U187,Chapati,2,BP,436.0
+U187,Idli,2,BP,393.0
+U187,Burger,1,BP,135.0
+U187,Fish Curry,5,BP,453.0
+U187,Paneer,5,BP,124.0
+U187,Boiled Eggs,4,BP,450.0
+U187,Fried Rice,5,BP,483.0
+U187,Brown Rice,3,BP,298.0
+U187,Curd,5,BP,242.0
+U187,Fruits,3,BP,349.0
+U187,Vegetable Curry,5,BP,399.0
+U187,Grilled Chicken,3,BP,146.0
+U187,Smoothie,5,BP,368.0
+U187,Sprouts,4,BP,346.0
+U188,Vegetable Curry,3,BP,366.0
+U188,Boiled Eggs,2,BP,85.0
+U188,Paneer,2,BP,433.0
+U188,Smoothie,3,BP,210.0
+U188,Oats,1,BP,237.0
+U188,Brown Rice,3,BP,339.0
+U188,Sweets,5,BP,245.0
+U188,Pizza,1,BP,138.0
+U188,Sprouts,3,BP,254.0
+U188,Dosa,4,BP,450.0
+U188,Salad,5,BP,395.0
+U188,Fried Rice,1,BP,169.0
+U188,Grilled Chicken,2,BP,249.0
+U188,Idli,3,BP,424.0
+U188,Chapati,4,BP,322.0
+U189,Sweets,5,Diabetes,233.0
+U189,Fruits,5,Diabetes,451.0
+U189,Dosa,3,Diabetes,364.0
+U189,Sprouts,5,Diabetes,89.0
+U189,Burger,2,Diabetes,375.0
+U189,Soup,3,Diabetes,489.0
+U189,Idli,3,Diabetes,113.0
+U189,Smoothie,2,Diabetes,223.0
+U189,Curd,1,Diabetes,253.0
+U189,Oats,4,Diabetes,400.0
+U190,Vegetable Curry,5,Diabetes,234.0
+U190,Salad,2,Diabetes,137.0
+U190,Paneer,3,Diabetes,481.0
+U190,Sprouts,1,Diabetes,478.0
+U190,Brown Rice,2,Diabetes,127.0
+U190,Fruits,4,Diabetes,339.0
+U190,Smoothie,1,Diabetes,489.0
+U190,Sweets,4,Diabetes,336.0
+U190,Boiled Eggs,2,Diabetes,177.0
+U190,Pizza,3,Diabetes,327.0
+U190,Fish Curry,5,Diabetes,238.0
+U190,Curd,3,Diabetes,153.0
+U190,Dosa,1,Diabetes,500.0
+U190,Soup,5,Diabetes,426.0
+U191,Brown Rice,3,Diabetes,319.0
+U191,Dosa,1,Diabetes,132.0
+U191,Soup,5,Diabetes,472.0
+U191,Fried Rice,3,Diabetes,91.0
+U191,Salad,5,Diabetes,468.0
+U191,Oats,3,Diabetes,407.0
+U191,Fruits,2,Diabetes,244.0
+U191,Pizza,2,Diabetes,178.0
+U191,Sprouts,3,Diabetes,221.0
+U191,Paneer,5,Diabetes,243.0
+U191,Fish Curry,4,Diabetes,423.0
+U192,Fruits,5,Diabetes,243.0
+U192,Vegetable Curry,3,Diabetes,152.0
+U192,Grilled Chicken,3,Diabetes,373.0
+U192,Salad,2,Diabetes,167.0
+U192,Oats,1,Diabetes,239.0
+U192,Paneer,5,Diabetes,253.0
+U192,Burger,5,Diabetes,307.0
+U192,Idli,1,Diabetes,146.0
+U192,Brown Rice,1,Diabetes,321.0
+U192,Fried Rice,1,Diabetes,134.0
+U192,Soup,4,Diabetes,107.0
+U192,Pizza,1,Diabetes,298.0
+U193,Fish Curry,5,BP,120.0
+U193,Pizza,4,BP,370.0
+U193,Dosa,2,BP,127.0
+U193,Curd,4,BP,129.0
+U193,Paneer,4,BP,238.0
+U193,Vegetable Curry,4,BP,320.0
+U193,Idli,2,BP,194.0
+U193,Salad,2,BP,395.0
+U193,Fried Rice,3,BP,266.0
+U193,Sprouts,4,BP,173.0
+U194,Dosa,5,BP,132.0
+U194,Sweets,4,BP,498.0
+U194,Oats,1,BP,246.0
+U194,Chapati,5,BP,412.0
+U194,Pizza,1,BP,485.0
+U194,Brown Rice,3,BP,352.0
+U194,Vegetable Curry,4,BP,285.0
+U194,Boiled Eggs,5,BP,291.0
+U194,Soup,2,BP,397.0
+U194,Fried Rice,2,BP,360.0
+U194,Fruits,2,BP,326.0
+U194,Idli,4,BP,113.0
+U194,Sprouts,3,BP,186.0
+U195,Pizza,5,BP,129.0
+U195,Sprouts,4,BP,170.0
+U195,Burger,3,BP,287.0
+U195,Boiled Eggs,1,BP,386.0
+U195,Vegetable Curry,1,BP,430.0
+U195,Fish Curry,5,BP,474.0
+U195,Dosa,4,BP,247.0
+U195,Brown Rice,4,BP,410.0
+U195,Curd,1,BP,126.0
+U195,Paneer,2,BP,498.0
+U195,Fried Rice,2,BP,377.0
+U195,Soup,1,BP,467.0
+U195,Idli,2,BP,418.0
+U195,Chapati,2,BP,311.0
+U196,Fish Curry,5,BP,84.0
+U196,Pizza,5,BP,341.0
+U196,Dosa,4,BP,145.0
+U196,Smoothie,3,BP,111.0
+U196,Fried Rice,3,BP,361.0
+U196,Sprouts,1,BP,80.0
+U196,Vegetable Curry,5,BP,500.0
+U196,Fruits,3,BP,136.0
+U196,Paneer,3,BP,95.0
+U196,Burger,2,BP,301.0
+U196,Soup,5,BP,281.0
+U196,Sweets,3,BP,444.0
+U196,Idli,4,BP,287.0
+U196,Oats,4,BP,302.0
+U197,Sweets,2,Diabetes,148.0
+U197,Fruits,1,Diabetes,116.0
+U197,Smoothie,1,Diabetes,153.0
+U197,Soup,4,Diabetes,416.0
+U197,Curd,4,Diabetes,149.0
+U197,Idli,1,Diabetes,150.0
+U197,Burger,4,Diabetes,313.0
+U197,Chapati,5,Diabetes,297.0
+U197,Pizza,5,Diabetes,172.0
+U197,Sprouts,4,Diabetes,340.0
+U198,Soup,3,BP,97.0
+U198,Curd,1,BP,370.0
+U198,Boiled Eggs,4,BP,440.0
+U198,Vegetable Curry,3,BP,137.0
+U198,Idli,5,BP,326.0
+U198,Paneer,1,BP,152.0
+U198,Oats,5,BP,464.0
+U198,Dosa,3,BP,318.0
+U198,Burger,5,BP,120.0
+U198,Salad,5,BP,392.0
+U198,Grilled Chicken,1,BP,205.0
+U198,Fruits,4,BP,402.0
+U198,Smoothie,1,BP,430.0
+U198,Fish Curry,5,BP,488.0
+U198,Pizza,5,BP,239.0
+U199,Burger,1,Diabetes,435.0
+U199,Oats,5,Diabetes,463.0
+U199,Sweets,3,Diabetes,452.0
+U199,Dosa,5,Diabetes,213.0
+U199,Fish Curry,1,Diabetes,402.0
+U199,Paneer,4,Diabetes,376.0
+U199,Curd,2,Diabetes,373.0
+U199,Vegetable Curry,1,Diabetes,416.0
+U199,Smoothie,3,Diabetes,494.0
+U199,Soup,5,Diabetes,93.0
+U199,Fruits,3,Diabetes,328.0
+U199,Fried Rice,1,Diabetes,144.0
+U199,Chapati,5,Diabetes,119.0
+U200,Fruits,3,BP,493.0
+U200,Grilled Chicken,2,BP,213.0
+U200,Pizza,2,BP,328.0
+U200,Burger,2,BP,489.0
+U200,Oats,5,BP,96.0
+U200,Curd,3,BP,123.0
+U200,Brown Rice,2,BP,384.0
+U200,Paneer,2,BP,333.0
+U200,Chapati,4,BP,474.0
+U200,Soup,4,BP,201.0
+U200,Dosa,4,BP,451.0
+U200,Boiled Eggs,2,BP,187.0
+81,Burger,4,BP,
+81,Sprouts,5,BP,
+81,Grilled Chicken,5,Diabetes,
+81,Grilled Chicken,5,Diabetes,
+81,Grilled Chicken,5,Diabetes,
+21,pasta,1,BP,122.0
+100,orange juice,2,BP,156.0
+66,soup,2,BP,230.0
+374,borito,4,BP,156.0

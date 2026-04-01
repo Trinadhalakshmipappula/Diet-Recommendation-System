@@ -1,0 +1,73 @@
+.stApp {
+    background: linear-gradient(135deg, #f5fff7, #e8f5ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0f172a, #1e293b);
+    color: white;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+.main-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #065f46;
+    text-align: center;
+    padding: 10px;
+}
+
+.sub-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-top: 15px;
+}
+
+.card {
+    background: white;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.food-card {
+    background: transparent;   /* removes green */
+    padding: 16px;
+    border-radius: 12px;
+    color: #111827;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: none;          /* removes shadow */
+    border: 1px solid #d1d5db; /* simple outline */
+}
+
+
+.stButton>button {
+    background: linear-gradient(135deg, #16a34a, #22c55e);
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    height: 45px;
+    width: 100%;
+    border: none;
+}
+
+.stButton>button:hover {
+    background: linear-gradient(135deg, #15803d, #16a34a);
+}
+/* Center radio items slightly */
+section[data-testid="stSidebar"] .stRadio > div {
+    padding-left: 18px;
+}
+
